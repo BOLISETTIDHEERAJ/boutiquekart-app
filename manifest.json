@@ -1,0 +1,16 @@
+{
+  "name": "BoutiqueKart — Hyderabad Fabric & Matching Hub",
+  "short_name": "BoutiqueKart",
+  "description": "Same-day fabric, lining, blouse material, and trims ordering for Hyderabad boutiques, tailors, and matching centers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F7F9",
+  "theme_color": "#0E1116",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
