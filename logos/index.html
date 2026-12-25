@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>BoutiqueKart — Brand Logo Studio &amp; Shortlist (35 Options)</title>
-  <meta name="description" content="Explore 35 BoutiqueKart logo concepts (Top 20 curated flagship picks + full studio archive + physical swatch cards) with live phone-icon previews and 1-tap WhatsApp voting." />
-  <meta property="og:title" content="BoutiqueKart — Pick the Official Brand Logo" />
-  <meta property="og:description" content="20 Curated Flagship Logos · 35 Total Concepts · Live Android Icon &amp; App Header Previews · 1-Tap WhatsApp Shortlist" />
+  <title>BoutiqueKart — Brand Logo Studio (Round 2 + All 55 Options)</title>
+  <meta name="description" content="Round 2: 20 fresh ultra-clean vector logos built from Ankit's Top Picks (#18 Dual Swatch BK & #02 bk. Signature) + full 55-logo studio archive + live phone, 3-app & physical swatch card previews." />
+  <meta property="og:title" content="BoutiqueKart — Round 2 Logo Studio (20 Fresh Picks)" />
+  <meta property="og:description" content="20 brand-new minimal vector logos tailored to Dual Swatch + bk. Signature · Live Phone, 3-App & Swatch Card Previews · 1-Tap WhatsApp Shortlist" />
+  <link rel="icon" href="../favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --linen: #EDE4D6;
@@ -33,12 +34,13 @@
       background: var(--linen);
       color: var(--ink);
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      padding-bottom: 112px;
+      padding-bottom: 118px;
       line-height: 1.45;
     }
 
     .font-display { font-family: 'Fraunces', Georgia, serif; }
     .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .font-geo { font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif; }
 
     /* Hero Masthead */
     .masthead {
@@ -67,7 +69,7 @@
     }
     .hero-title {
       margin: 12px 0 8px;
-      font-size: clamp(26px, 5vw, 40px);
+      font-size: clamp(25px, 4.8vw, 39px);
       line-height: 1.1;
       letter-spacing: -0.02em;
       font-weight: 700;
@@ -75,8 +77,8 @@
     .hero-title span { color: var(--zari); }
     .hero-sub {
       margin: 0;
-      max-width: 680px;
-      color: rgba(255, 255, 255, 0.84);
+      max-width: 720px;
+      color: rgba(255, 255, 255, 0.85);
       font-size: 14px;
     }
     .hero-stats {
@@ -104,7 +106,7 @@
       position: sticky;
       top: 0;
       z-index: 30;
-      background: rgba(250, 247, 242, 0.94);
+      background: rgba(250, 247, 242, 0.95);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
       padding: 10px 16px;
@@ -142,6 +144,16 @@
       color: #fff;
       box-shadow: 0 4px 12px rgba(90, 18, 38, 0.22);
     }
+    .pill-new {
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: #F5E1B8;
+      color: #3F0A19;
+      text-transform: uppercase;
+    }
     .pill-count {
       font-size: 10.5px;
       padding: 1px 6px;
@@ -163,8 +175,9 @@
     .section-note {
       background: var(--paper);
       border: 1px solid var(--border);
+      border-left: 4px solid var(--maroon);
       border-radius: 14px;
-      padding: 12px 14px;
+      padding: 12px 15px;
       margin-bottom: 16px;
       display: flex;
       align-items: center;
@@ -175,6 +188,29 @@
       color: var(--muted);
     }
     .section-note strong { color: var(--ink); }
+
+    /* Sub-group headings in Round 2 */
+    .group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 22px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border-strong);
+    }
+    .group-head:first-child { margin-top: 4px; }
+    .group-head h2 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .group-head span {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
 
     /* Logo Grid */
     .logo-grid {
@@ -216,20 +252,21 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 14px;
+      padding: 16px;
       cursor: pointer;
       overflow: hidden;
     }
     .card-stage img, .card-stage svg.vector-mark {
-      width: 84%;
-      height: 84%;
+      width: 82%;
+      height: 82%;
       object-fit: contain;
       border-radius: 22%;
       transition: transform 0.2s ease;
+      filter: drop-shadow(0 8px 16px rgba(30, 26, 23, 0.10));
     }
     .logo-card:hover .card-stage img,
     .logo-card:hover .card-stage svg.vector-mark {
-      transform: scale(1.04);
+      transform: scale(1.045);
     }
 
     .badge-num {
@@ -238,7 +275,7 @@
       left: 10px;
       padding: 3px 8px;
       border-radius: 8px;
-      background: rgba(30, 26, 23, 0.86);
+      background: rgba(30, 26, 23, 0.88);
       color: #fff;
       font-size: 11px;
       font-weight: 700;
@@ -253,6 +290,20 @@
       background: #FBF4E4;
       border: 1px solid #DFC080;
       color: #7A510A;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .badge-ankit {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #E8F6F0;
+      border: 1px solid #8AD3B5;
+      color: #085A3D;
       font-size: 10px;
       font-weight: 800;
       letter-spacing: 0.04em;
@@ -473,7 +524,7 @@
     .modal-backdrop.open { display: flex; }
     .modal {
       width: 100%;
-      max-width: 680px;
+      max-width: 720px;
       max-height: 92dvh;
       overflow-y: auto;
       background: var(--paper);
@@ -505,13 +556,13 @@
       font-weight: 700;
       cursor: pointer;
     }
-    .modal-body { padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+    .modal-body { padding: 16px; display: flex; flex-direction: column; gap: 14px; }
     .preview-row {
       display: grid;
       grid-template-columns: 1fr;
       gap: 12px;
     }
-    @media (min-width: 560px) { .preview-row { grid-template-columns: 200px 1fr; } }
+    @media (min-width: 580px) { .preview-row { grid-template-columns: 204px 1fr; } }
 
     .big-icon-box {
       background: #F7F3EC;
@@ -528,6 +579,7 @@
       height: 92%;
       object-fit: contain;
       border-radius: 22%;
+      filter: drop-shadow(0 8px 18px rgba(30, 26, 23, 0.14));
     }
 
     .mockup-panel {
@@ -580,10 +632,10 @@
       max-width: 68px;
     }
 
-    /* App Header Lockups */
+    /* App Header Lockups & Swatch Card Mockup */
     .lockup-light, .lockup-maroon {
       border-radius: 12px;
-      padding: 10px 14px;
+      padding: 9px 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -598,11 +650,11 @@
       background: var(--maroon);
       color: #fff;
     }
-    .lockup-brand { display: flex; align-items: center; gap: 10px; }
+    .lockup-brand { display: flex; align-items: center; gap: 9px; }
     .lockup-icon {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
       overflow: hidden;
       background: #fff;
       display: flex;
@@ -611,12 +663,45 @@
       flex-shrink: 0;
     }
     .lockup-icon img, .lockup-icon svg { width: 100%; height: 100%; object-fit: cover; }
-    .lockup-word { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; }
+    .lockup-word { font-size: 17px; font-weight: 700; letter-spacing: -0.02em; }
     .lockup-tag {
       font-size: 10px;
       font-weight: 700;
       padding: 3px 8px;
       border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Physical Swatch Card Live Print Preview */
+    .swatch-print-preview {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .swatch-strip-demo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #FAF7F2;
+      border: 1.5px solid #D5C8B5;
+      border-radius: 12px;
+      padding: 8px 12px;
+      flex: 1;
+      min-width: 220px;
+    }
+    .swatch-cloth-chip {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      background: repeating-linear-gradient(45deg, #6E142C 0 2px, #5A1226 2px 4px);
+      border: 1px solid rgba(0,0,0,0.12);
+      flex-shrink: 0;
     }
 
     .sheet-box {
@@ -665,15 +750,15 @@
 
   <header class="masthead">
     <div class="masthead-inner">
-      <div class="eyebrow font-mono">BOUTIQUEKART · BRAND IDENTITY STUDIO</div>
-      <h1 class="hero-title font-display">Pick the Official <span>BoutiqueKart</span> Logo</h1>
+      <div class="eyebrow font-mono">BOUTIQUEKART · ROUND 2 BRAND STUDIO</div>
+      <h1 class="hero-title font-display">Round 2: <span>20 Fresh Vector Logos</span></h1>
       <p class="hero-sub">
-        20 curated flagship picks + all 35 studio logo concepts + 4 countertop swatch card mockups. Tap any logo to test it live on an Android home screen &amp; app header, then shortlist your favorites to send on WhatsApp.
+        Built directly off Ankit's Round 1 picks (<b>#18 Dual Swatch BK</b> + <b>#02 bk. Signature</b>) — ultra-clean startup geometry, razor-sharp typography, zero visual clutter. Tap any logo to test it live on Android, 3-App Headers &amp; Physical Swatch Cards.
       </p>
       <div class="hero-stats">
-        <span class="stat-pill"><b>20</b> Curated Flagship Picks</span>
-        <span class="stat-pill"><b>35</b> Total Logo Concepts</span>
-        <span class="stat-pill"><b>4</b> Countertop Swatch Decks</span>
+        <span class="stat-pill"><b>20</b> Brand-New Round 2 Vectors</span>
+        <span class="stat-pill"><b>55</b> Total Studio Concepts</span>
+        <span class="stat-pill"><b>4</b> Physical Swatch Decks</span>
         <span class="stat-pill"><b>1-Tap</b> WhatsApp Shortlist</span>
       </div>
     </div>
@@ -692,7 +777,7 @@
   <div class="dock">
     <div class="dock-inner">
       <div class="dock-left">
-        <div id="dockContent" class="dock-empty">Tap <b>+ Pick</b> on up to 5 favorite logos to build your shortlist for Dheeraj.</div>
+        <div id="dockContent" class="dock-empty">Tap <b>+ Pick</b> on up to 5 favorite logos to build your shortlist.</div>
       </div>
       <div class="dock-actions">
         <button type="button" class="btn-copy" id="btnCopy" onclick="copyPicks()">Copy</button>
@@ -720,8 +805,230 @@
   <div class="toast" id="toast">Copied to clipboard!</div>
 
   <script>
-    // 4 Precision Vector SVG Marks crafted directly in BoutiqueKart v6.2 Heritage Atelier palette
+    // =========================================================================
+    // 24 PRECISION VECTOR SVG MARKS (20 Brand-New Round 2 + 4 v6.2 Round 1)
+    // =========================================================================
     const VECTOR_SVGS = {
+      // ---------- FAMILY A: FUSION (#18 Dual Swatch + #02 bk. Signature) ----------
+
+      // R2-01: Dual Swatch bk. (Ivory) — Direct fusion of Ankit's #1 and #2 picks
+      'r2-01': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#FFFFFF"/>
+        <rect x="1.5" y="1.5" width="117" height="117" rx="24.5" fill="none" stroke="#E3D9CB" stroke-width="2"/>
+        <g transform="rotate(15 68 62)">
+          <rect x="49" y="23" width="46" height="72" rx="12" fill="#D99B38"/>
+          <circle cx="72" cy="81" r="4.8" fill="#FAF7F2"/>
+        </g>
+        <g transform="rotate(-7 49 61)">
+          <rect x="21" y="22" width="56" height="75" rx="12" fill="#5A1226"/>
+          <text x="48.5" y="70" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="33" letter-spacing="-1.6">bk<tspan fill="#F5E1B8">.</tspan></text>
+        </g>
+      </svg>`,
+
+      // R2-02: Dual Swatch bk. (Obsidian Dark Mode)
+      'r2-02': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#1B1715"/>
+        <rect x="2" y="2" width="116" height="116" rx="24" fill="none" stroke="#F5E1B8" stroke-opacity="0.16" stroke-width="1.5"/>
+        <g transform="rotate(15 68 62)">
+          <rect x="49" y="23" width="46" height="72" rx="12" fill="#E3AA48"/>
+          <circle cx="72" cy="81" r="4.8" fill="#1B1715"/>
+        </g>
+        <g transform="rotate(-7 49 61)">
+          <rect x="21" y="22" width="56" height="75" rx="12" fill="#B81D38"/>
+          <text x="48.5" y="70" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="33" letter-spacing="-1.6">bk<tspan fill="#F5E1B8">.</tspan></text>
+        </g>
+      </svg>`,
+
+      // R2-03: Pantone Chip bk. — Authentic Pantone fabric shade card app icon
+      'r2-03': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#FAF7F2"/>
+        <rect x="1.5" y="1.5" width="117" height="117" rx="24.5" fill="none" stroke="#DDD2C2" stroke-width="2"/>
+        <path d="M12 24 C12 16.5 16.5 12 24 12 H96 C103.5 12 108 16.5 108 24 V78 H12 Z" fill="#5A1226"/>
+        <circle cx="94" cy="26" r="5" fill="#F5E1B8" fill-opacity="0.9"/>
+        <text x="23" y="67" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="40" letter-spacing="-2">bk<tspan fill="#F5E1B8">.</tspan></text>
+        <rect x="18" y="88" width="46" height="6.5" rx="3.25" fill="#1E1A17"/>
+        <rect x="18" y="99" width="28" height="4.5" rx="2.25" fill="#9A8F83"/>
+        <circle cx="99" cy="94" r="6" fill="#D99B38"/>
+        <circle cx="84" cy="94" r="6" fill="#0D7F57"/>
+      </svg>`,
+
+      // R2-04: Tri-Deck Swatch bk — 3 fanned cards (Maroon, Zari, Emerald) + grommet
+      'r2-04': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#FAF7F2"/>
+        <rect x="1.5" y="1.5" width="117" height="117" rx="24.5" fill="none" stroke="#E3D9CB" stroke-width="2"/>
+        <g transform="rotate(26 42 84)">
+          <rect x="30" y="25" width="46" height="72" rx="11" fill="#0D7F57"/>
+        </g>
+        <g transform="rotate(11 42 84)">
+          <rect x="27" y="23" width="48" height="74" rx="11" fill="#D99B38"/>
+        </g>
+        <g transform="rotate(-6 42 84)">
+          <rect x="22" y="21" width="52" height="77" rx="11" fill="#5A1226"/>
+          <circle cx="38" cy="83" r="5.5" fill="#FAF7F2" stroke="#D99B38" stroke-width="2.5"/>
+          <text x="48" y="61" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="29" letter-spacing="-1.4">bk</text>
+        </g>
+      </svg>`,
+
+      // R2-05: Corner-Fold Swatch bk. — Deep maroon cloth with peeled zari corner
+      'r2-05': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#5A1226"/>
+        <path d="M120 76 V94 C120 108.4 108.4 120 94 120 H76 Z" fill="#FAF7F2"/>
+        <path d="M76 120 V90 C76 82.3 82.3 76 90 76 H120 Z" fill="#D99B38"/>
+        <text x="53" y="71" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="48" letter-spacing="-2.4">bk<tspan fill="#F5E1B8">.</tspan></text>
+      </svg>`,
+
+      // R2-06: Dual Swatch BK Pro — Polished studio evolution of Ankit's #18 pick
+      'r2-06': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#FFFFFF"/>
+        <rect x="1.5" y="1.5" width="117" height="117" rx="24.5" fill="none" stroke="#E3D9CB" stroke-width="2"/>
+        <g transform="rotate(14 68 62)">
+          <rect x="52" y="23" width="44" height="72" rx="11" fill="#E0A53C"/>
+          <path d="M78 46 L68 58 L79 71" fill="none" stroke="#3F0A19" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="74" cy="83" r="4" fill="#FAF7F2"/>
+        </g>
+        <g transform="rotate(-7 46 61)">
+          <rect x="23" y="22" width="48" height="75" rx="11" fill="#5A1226"/>
+          <text x="47" y="70" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="38">B</text>
+          <circle cx="47" cy="84" r="3.5" fill="#F5E1B8" fill-opacity="0.7"/>
+        </g>
+      </svg>`,
+
+      // ---------- FAMILY B: bk. SIGNATURE EVOLUTIONS (Upgrading #02) ----------
+
+      // R2-07: bk. Heritage Maroon — Ultra-clean Zepto/Blinkit recall in v6.2 Maroon
+      'r2-07': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#5A1226"/>
+        <rect x="6" y="6" width="108" height="108" rx="20.5" fill="none" stroke="#F5E1B8" stroke-opacity="0.24" stroke-width="1.5"/>
+        <text x="61" y="79" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="58" letter-spacing="-3.2">bk<tspan fill="#E5AF4F">.</tspan></text>
+      </svg>`,
+
+      // R2-08: bk Swatch-Dot Trio — The dot is replaced by 3 crisp fabric-shade pills
+      'r2-08': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#1B1715"/>
+        <text x="51" y="79" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="56" letter-spacing="-3">bk</text>
+        <rect x="85" y="45" width="15" height="9" rx="4.5" fill="#C41E3A"/>
+        <rect x="85" y="57.5" width="15" height="9" rx="4.5" fill="#E4AE4A"/>
+        <rect x="85" y="70" width="15" height="9" rx="4.5" fill="#0D7F57"/>
+      </svg>`,
+
+      // R2-09: bk. Sindoor Pop — High-energy consumer app crimson + warm gold dot
+      'r2-09': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="gSindoor" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#CC1F3E"/>
+            <stop offset="100%" stop-color="#8C1028"/>
+          </linearGradient>
+        </defs>
+        <rect width="120" height="120" rx="26" fill="url(#gSindoor)"/>
+        <text x="61" y="79" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="58" letter-spacing="-3.2">bk<tspan fill="#FFD57E">.</tspan></text>
+      </svg>`,
+
+      // R2-10: bk. Obsidian Luxe — Matte black + warm ivory + Sindoor crimson dot
+      'r2-10': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#1B1715"/>
+        <text x="61" y="79" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="58" letter-spacing="-3.2">bk<tspan fill="#D92344">.</tspan></text>
+        <rect x="26" y="92" width="68" height="3.5" rx="1.75" fill="#D99B38"/>
+      </svg>`,
+
+      // R2-11: bk. Ivory Minimal — Crisp white tile, deep maroon ink, antique gold dot
+      'r2-11': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#FFFFFF"/>
+        <rect x="1.5" y="1.5" width="117" height="117" rx="24.5" fill="none" stroke="#DED3C3" stroke-width="2"/>
+        <text x="61" y="79" text-anchor="middle" fill="#5A1226" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="58" letter-spacing="-3.2">bk<tspan fill="#D99B38">.</tspan></text>
+      </svg>`,
+
+      // R2-12: b-k Zari Stitch — Lowercase b & k linked by a golden silk stitch pill
+      'r2-12': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#5A1226"/>
+        <text x="37" y="78" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="55">b</text>
+        <text x="84" y="78" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="55">k</text>
+        <rect x="52" y="57" width="16" height="7.5" rx="3.75" fill="#E6B254"/>
+      </svg>`,
+
+      // R2-13: BK. Atelier Serif — Editorial Fraunces serif monogram in champagne zari
+      'r2-13': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#470C1D"/>
+        <rect x="8" y="8" width="104" height="104" rx="19" fill="none" stroke="#F5E1B8" stroke-opacity="0.34" stroke-width="1.2"/>
+        <text x="61" y="76" text-anchor="middle" fill="#F5E1B8" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="48" letter-spacing="-1.5">BK<tspan fill="#D99B38">.</tspan></text>
+        <text x="60" y="96" text-anchor="middle" fill="#F5E1B8" fill-opacity="0.68" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="8.5" letter-spacing="2.4">ATELIER</text>
+      </svg>`,
+
+      // R2-14: bk Ticket Tab — Crisp bk with tiny tilted zari swatch tag above the k
+      'r2-14': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#FAF7F2"/>
+        <rect x="1.5" y="1.5" width="117" height="117" rx="24.5" fill="none" stroke="#E0D5C5" stroke-width="2"/>
+        <g transform="rotate(14 87 30)">
+          <rect x="75" y="18" width="22" height="28" rx="6" fill="#D99B38"/>
+          <circle cx="86" cy="25" r="2.6" fill="#FAF7F2"/>
+        </g>
+        <text x="56" y="82" text-anchor="middle" fill="#5A1226" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="56" letter-spacing="-3">bk</text>
+        <rect x="25" y="92" width="70" height="5" rx="2.5" fill="#B81D38"/>
+      </svg>`,
+
+      // ---------- FAMILY C: ULTRA-CLEAN GEOMETRIC SWATCH MARKS (Upgrading #18) ----------
+
+      // R2-15: Split-Pill Swatch B — Swiss Bauhaus geometric B built from 3 color swatches
+      'r2-15': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#FFFFFF"/>
+        <rect x="1.5" y="1.5" width="117" height="117" rx="24.5" fill="none" stroke="#E3D9CB" stroke-width="2"/>
+        <rect x="26" y="22" width="24" height="76" rx="12" fill="#5A1226"/>
+        <rect x="55" y="22" width="38" height="35" rx="17.5" fill="#D99B38"/>
+        <rect x="55" y="61" width="42" height="37" rx="18.5" fill="#B81D38"/>
+        <circle cx="38" cy="34" r="4" fill="#F5E1B8"/>
+      </svg>`,
+
+      // R2-16: Grommet Swatch Card B — Upright single Pantone cloth tag with brass eyelet
+      'r2-16': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#1B1715"/>
+        <rect x="27" y="17" width="66" height="86" rx="14" fill="#5A1226"/>
+        <rect x="27" y="17" width="66" height="86" rx="14" fill="none" stroke="#F5E1B8" stroke-opacity="0.28" stroke-width="1.5"/>
+        <circle cx="42" cy="32" r="6" fill="#1B1715" stroke="#E4AE4A" stroke-width="3"/>
+        <text x="60" y="81" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="44">B</text>
+        <rect x="63" y="28" width="19" height="7" rx="3.5" fill="#E4AE4A"/>
+      </svg>`,
+
+      // R2-17: Twin Swatch Tiles B + K — Left maroon swatch B, right zari swatch K
+      'r2-17': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#FAF7F2"/>
+        <rect x="1.5" y="1.5" width="117" height="117" rx="24.5" fill="none" stroke="#E3D9CB" stroke-width="2"/>
+        <rect x="17" y="20" width="42" height="68" rx="11" fill="#5A1226"/>
+        <text x="38" y="66" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="35">B</text>
+        <rect x="61" y="32" width="42" height="68" rx="11" fill="#D99B38"/>
+        <text x="82" y="78" text-anchor="middle" fill="#1E1A17" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="35">K</text>
+      </svg>`,
+
+      // R2-18: Corner-Peel Swatch B — Crimson fabric tile with crisp top-right zari fold
+      'r2-18': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#FAF7F2"/>
+        <rect x="1.5" y="1.5" width="117" height="117" rx="24.5" fill="none" stroke="#E3D9CB" stroke-width="2"/>
+        <path d="M22 30 C22 23.4 27.4 18 34 18 H72 L98 44 V88 C98 94.6 92.6 100 86 100 H34 C27.4 100 22 94.6 22 88 Z" fill="#5A1226"/>
+        <path d="M72 18 V36 C72 40.4 75.6 44 80 44 H98 Z" fill="#E3AA48"/>
+        <text x="56" y="78" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="46">B</text>
+      </svg>`,
+
+      // R2-19: Modular Swatch Grid B — 4 rounded fabric squares arranged into a crisp mark
+      'r2-19': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#1B1715"/>
+        <rect x="20" y="20" width="37" height="37" rx="10" fill="#B81D38"/>
+        <rect x="63" y="20" width="37" height="37" rx="18.5" fill="#E3AA48"/>
+        <rect x="20" y="63" width="37" height="37" rx="10" fill="#5A1226"/>
+        <rect x="63" y="63" width="37" height="37" rx="10" fill="#0D7F57"/>
+        <text x="38.5" y="47" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="25">b</text>
+        <text x="81.5" y="90" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="25">k</text>
+      </svg>`,
+
+      // R2-20: Exact-Match Swatch bk — Paired maroon + zari swatches with emerald match tick
+      'r2-20': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="120" height="120" rx="26" fill="#FFFFFF"/>
+        <rect x="1.5" y="1.5" width="117" height="117" rx="24.5" fill="none" stroke="#E3D9CB" stroke-width="2"/>
+        <rect x="47" y="21" width="52" height="58" rx="13" fill="#E3AA48"/>
+        <rect x="21" y="37" width="56" height="62" rx="13" fill="#5A1226"/>
+        <text x="49" y="79" text-anchor="middle" fill="#FAF7F2" font-family="Outfit, 'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="31" letter-spacing="-1.4">bk</text>
+        <circle cx="88" cy="86" r="15" fill="#0D7F57" stroke="#FFFFFF" stroke-width="3.5"/>
+        <path d="M81.5 86 L86 90.5 L95 81.5" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>`,
+
+      // ---------- ROUND 1 v6.2 VECTOR MARKS (Preserved!) ----------
       'v62-loom': `<svg class="vector-mark" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
         <rect width="120" height="120" rx="26" fill="#5A1226"/>
         <rect x="6" y="6" width="108" height="108" rx="21" fill="none" stroke="#F5E1B8" stroke-opacity="0.28" stroke-width="1.5"/>
@@ -763,11 +1070,58 @@
     };
 
     const LOGOS = [
-      // === TOP 20 CURATED FLAGSHIP PICKS (Ordered strongest first!) ===
+      // === ROUND 2: 20 FRESH ULTRA-CLEAN VECTORS (Tailored to Ankit's #18 + #02 Picks!) ===
+      // Group 1: Fusion (#18 Dual Swatch + #02 bk. Signature)
+      { id: 101, code: 'R2-01', name: 'Dual Swatch bk. (Ivory)', cat: 'vector', round2: true, r2Group: 'fusion', directorPick: true, svgKey: 'r2-01',
+        desc: 'Direct fusion of Ankit\'s #18 and #02 picks: tilted Heritage Maroon card carrying crisp bk. with Antique Zari swatch peeking behind.' },
+      { id: 102, code: 'R2-02', name: 'Dual Swatch bk. (Obsidian)', cat: 'vector', round2: true, r2Group: 'fusion', svgKey: 'r2-02',
+        desc: 'Dark-mode twin of R2-01 — Sindoor Crimson + Zari Gold swatch cards popping fiercely on matte obsidian ink.' },
+      { id: 103, code: 'R2-03', name: 'Pantone Chip bk.', cat: 'swatch', round2: true, r2Group: 'fusion', directorPick: true, svgKey: 'r2-03',
+        desc: 'Turns the entire app icon into a real Pantone textile shade card — maroon swatch block with bk. + micro shade dots below.' },
+      { id: 104, code: 'R2-04', name: 'Tri-Deck Swatch bk', cat: 'swatch', round2: true, r2Group: 'fusion', svgKey: 'r2-04',
+        desc: 'Three fanned flat swatch cards (Maroon, Zari, Emerald) pinned by a brass grommet ring, stamped with bold bk.' },
+      { id: 105, code: 'R2-05', name: 'Corner-Fold bk.', cat: 'unicorn', round2: true, r2Group: 'fusion', svgKey: 'r2-05',
+        desc: 'Full-bleed Heritage Maroon cloth square with a crisp turned-up zari corner fold — clean, tactile, zero clipart.' },
+      { id: 106, code: 'R2-06', name: 'Dual Swatch BK Pro', cat: 'vector', round2: true, r2Group: 'fusion', svgKey: 'r2-06',
+        desc: 'Studio-refined evolution of #18: bold B on maroon card paired with a sharp K chevron nestled on the zari swatch.' },
+
+      // Group 2: bk. Signature Wordmarks (Upgrading #02)
+      { id: 107, code: 'R2-07', name: 'bk. Heritage Maroon', cat: 'unicorn', round2: true, r2Group: 'wordmark', directorPick: true, svgKey: 'r2-07',
+        desc: 'Zepto/Blinkit-level recall tuned to BoutiqueKart v6.2: deep #5A1226 maroon squircle, tight geometric bk, golden zari period.' },
+      { id: 108, code: 'R2-08', name: 'bk Swatch-Dot Trio', cat: 'unicorn', round2: true, r2Group: 'wordmark', directorPick: true, svgKey: 'r2-08',
+        desc: 'Clever startup signature: clean white bk on matte black where the dot becomes 3 stacked silk shade pills (Crimson, Zari, Emerald).' },
+      { id: 109, code: 'R2-09', name: 'bk. Sindoor Pop', cat: 'unicorn', round2: true, r2Group: 'wordmark', svgKey: 'r2-09',
+        desc: 'Vibrant bridal Sindoor Crimson gradient with bright white bk and warm gold dot — unmissable on cluttered Android home screens.' },
+      { id: 110, code: 'R2-10', name: 'bk. Obsidian Luxe', cat: 'unicorn', round2: true, r2Group: 'wordmark', svgKey: 'r2-10',
+        desc: 'CRED-style monochrome obsidian with ivory bk, Sindoor dot & a thin antique-gold zari underline bar.' },
+      { id: 111, code: 'R2-11', name: 'bk. Ivory Minimal', cat: 'unicorn', round2: true, r2Group: 'wordmark', svgKey: 'r2-11',
+        desc: 'Ultra-clean pure white squircle with Heritage Maroon bk and gold period — calm, high-trust, effortless on printed swatch binders.' },
+      { id: 112, code: 'R2-12', name: 'b-k Zari Stitch', cat: 'unicorn', round2: true, r2Group: 'wordmark', svgKey: 'r2-12',
+        desc: 'Lowercase b and k anchored by a single horizontal zari stitch pill — subtle tailoring nod without looking busy.' },
+      { id: 113, code: 'R2-13', name: 'BK. Atelier Serif', cat: 'heritage', round2: true, r2Group: 'wordmark', svgKey: 'r2-13',
+        desc: 'High-fashion editorial Fraunces serif BK. in champagne zari over royal wine — luxury Sabyasachi/Nykaa Luxe positioning.' },
+      { id: 114, code: 'R2-14', name: 'bk Swatch Tag', cat: 'swatch', round2: true, r2Group: 'wordmark', svgKey: 'r2-14',
+        desc: 'Bold Heritage Maroon bk on warm paper with a tiny tilted golden fabric-tag hanging off the top shoulder of the k.' },
+
+      // Group 3: Ultra-Clean Geometric Swatch Marks (Upgrading #18)
+      { id: 115, code: 'R2-15', name: 'Split-Pill Swatch B', cat: 'vector', round2: true, r2Group: 'swatchgeo', directorPick: true, svgKey: 'r2-15',
+        desc: 'Swiss Bauhaus icon: 3 rounded color swatches (Maroon spine + Zari & Crimson loops) forming an unmistakable modern B.' },
+      { id: 116, code: 'R2-16', name: 'Grommet Swatch B', cat: 'swatch', round2: true, r2Group: 'swatchgeo', svgKey: 'r2-16',
+        desc: 'Single upright Pantone fabric card on obsidian with a punched brass grommet ring, gold shade code bar & crisp B.' },
+      { id: 117, code: 'R2-17', name: 'Twin Swatch Tiles BK', cat: 'vector', round2: true, r2Group: 'swatchgeo', svgKey: 'r2-17',
+        desc: 'Two staggered vertical cloth tiles — Heritage Maroon carrying B, Antique Zari carrying K. Zero clutter, scales cleanly to 16px.' },
+      { id: 118, code: 'R2-18', name: 'Corner-Peel Swatch B', cat: 'swatch', round2: true, r2Group: 'swatchgeo', svgKey: 'r2-18',
+        desc: 'Minimalist upright maroon cloth cut with a sharp top-right zari fold and bold centered B.' },
+      { id: 119, code: 'R2-19', name: 'Quad Swatch Grid bk', cat: 'vector', round2: true, r2Group: 'swatchgeo', svgKey: 'r2-19',
+        desc: 'Four rich textile shade tiles (Sindoor, Zari, Maroon, Emerald) with subtle b + k stamped cleanly on diagonal corners.' },
+      { id: 120, code: 'R2-20', name: 'Match-Check Swatch bk', cat: 'swatch', round2: true, r2Group: 'swatchgeo', svgKey: 'r2-20',
+        desc: 'Paired maroon & zari swatches with a crisp emerald verification badge — pure visual proof of "Exact Shade Match".' },
+
+      // === ROUND 1: TOP 20 CURATED FLAGSHIP PICKS ===
       { id: 1,  code: '#01', name: 'Silk Fold B', cat: 'unicorn', top20: true, directorPick: true, img: 'img/logo-16.jpg',
         desc: 'Myntra-caliber sculptural crimson & zari-gold silk ribbon forming a bold B. Zero clipart, unmistakably luxury textile.' },
-      { id: 2,  code: '#02', name: 'bk. Signature', cat: 'unicorn', top20: true, directorPick: true, img: 'img/logo-22.jpg',
-        desc: 'Zepto/Nykaa-level mass phone-screen recall. Splits cleanly into bk (Buyer), bk·mill (Partner), and bk·hub (Worker).' },
+      { id: 2,  code: '#02', name: 'bk. Signature', cat: 'unicorn', top20: true, ankitPick: true, img: 'img/logo-22.jpg',
+        desc: 'Ankit\'s Round 1 Pick #2 — Zepto/Nykaa-level mass phone-screen recall. Splits cleanly into bk, bk·mill, and bk·hub.' },
       { id: 3,  code: '#03', name: 'Swatch Fan Deck', cat: 'swatch', top20: true, directorPick: true, img: 'img/logo-27.jpg', sheet: 'img/sheet-27-swatchfan.jpg',
         desc: 'Three fanned Pantone-style cloth swatches (Sindoor, Zari, Emerald) pinned by a brass grommet — instant matching-center identity.' },
       { id: 4,  code: '#04', name: 'Kanjivaram Korvai B', cat: 'heritage', top20: true, directorPick: true, img: 'img/logo-21.jpg',
@@ -798,14 +1152,14 @@
         desc: 'The iconic yellow-and-crimson tailor inch-tape curved neatly into a B. Playful everyday hook straight from every tailor desk.' },
       { id: 17, code: '#17', name: 'Woven Zari Interlace', cat: 'vector', top20: true, img: 'img/logo-25-weave.jpg',
         desc: 'Our live v6.2 woven warp-and-weft icon in crimson, zari gold & ivory on obsidian. Industrial strength for all 3 apps.' },
-      { id: 18, code: '#18', name: 'Dual Swatch BK (Vector)', cat: 'vector', top20: true, svgKey: 'v62-dualswatch',
-        desc: 'Precision v6.2 vector mark: Heritage Maroon swatch card with crisp B overlapping an Antique Zari swatch card.' },
+      { id: 18, code: '#18', name: 'Dual Swatch BK (Vector)', cat: 'vector', top20: true, ankitPick: true, svgKey: 'v62-dualswatch',
+        desc: 'Ankit\'s Round 1 Pick #1 — Heritage Maroon swatch card with crisp B overlapping an Antique Zari swatch card.' },
       { id: 19, code: '#19', name: 'Atelier Crest BK (Vector)', cat: 'vector', top20: true, svgKey: 'v62-atelier-crest',
         desc: 'Editorial monochrome BK monogram on obsidian ink anchored by a single Kanjivaram crimson zari bar.' },
       { id: 20, code: '#20', name: '3-Fold Matching Prism', cat: 'vector', top20: true, svgKey: 'v62-prism3',
         desc: 'Three flowing precision silk bands (Blouse Maroon, Zari Gold, Lining Emerald) symbolizing complete 1-tap saree matching.' },
 
-      // === FULL STUDIO ARCHIVE (#21 to #35 — All Earlier Concepts Included!) ===
+      // === ROUND 1 STUDIO ARCHIVE (#21 to #35) ===
       { id: 21, code: '#21', name: 'Zari Loom Grid (Vector)', cat: 'vector', top20: false, svgKey: 'v62-loom',
         desc: 'Ultra-crisp SVG warp-and-weft diamond on Heritage Maroon #5A1226 — infinitely sharp from 16px favicon to warehouse signboard.' },
       { id: 22, code: '#22', name: 'Brass Ring Swatch Tag', cat: 'swatch', top20: false, img: 'img/logo-15.jpg',
@@ -850,26 +1204,27 @@
     ];
 
     const FILTERS = [
-      { key: 'top20',    label: 'Top 20 Flagship', count: LOGOS.filter(l => l.top20).length },
-      { key: 'all',      label: 'All Logos',       count: LOGOS.length },
-      { key: 'unicorn',  label: 'Unicorn & Minimal', count: LOGOS.filter(l => l.cat === 'unicorn').length },
-      { key: 'heritage', label: 'Heritage Indian', count: LOGOS.filter(l => l.cat === 'heritage').length },
-      { key: 'swatch',   label: 'Swatch & Craft',  count: LOGOS.filter(l => l.cat === 'swatch').length },
-      { key: 'vector',   label: 'v6.2 Vector',     count: LOGOS.filter(l => l.cat === 'vector').length },
+      { key: 'round2',   label: 'Round 2 · Fresh Picks', count: LOGOS.filter(l => l.round2).length, isNew: true },
+      { key: 'top20',    label: 'Round 1 Top 20',        count: LOGOS.filter(l => l.top20).length },
+      { key: 'all',      label: 'All Logos',             count: LOGOS.length },
+      { key: 'unicorn',  label: 'Unicorn & Minimal',     count: LOGOS.filter(l => l.cat === 'unicorn').length },
+      { key: 'swatch',   label: 'Swatch & Craft',        count: LOGOS.filter(l => l.cat === 'swatch').length },
+      { key: 'heritage', label: 'Heritage Indian',       count: LOGOS.filter(l => l.cat === 'heritage').length },
       { key: 'swatches', label: 'Physical Swatch Cards', count: SWATCHES.length },
     ];
 
     const NOTES = {
-      top20: '<strong>Curated Top 20 Flagship Options:</strong> Strongest non-repetitive directions across Unicorn, Heritage Indian, Swatch Craft, and v6.2 Precision Vector. Tap any card for live Android phone &amp; app header previews.',
-      all: '<strong>Complete 35-Logo Studio Archive:</strong> Every concept generated across all rounds — nothing hidden.',
-      unicorn: '<strong>Unicorn &amp; Minimal Direction:</strong> Non-literal brand marks built to sit alongside Myntra, Nykaa, and Zepto.',
-      heritage: '<strong>Heritage Indian Direction:</strong> Kanjivaram korvai, zari knots, kairi paisley &amp; peacock swatch motifs.',
-      swatch: '<strong>Swatch &amp; Tailor Craft Direction:</strong> Instant Hyderabad matching-center recognition — fan decks, shade wheels, needles &amp; thaans.',
-      vector: '<strong>v6.2 Precision Vector Marks:</strong> Pure mathematical SVG icons tuned directly to BoutiqueKart v6.2 (#5A1226 Heritage Maroon &amp; #F5E1B8 Antique Zari).',
+      round2: '<strong>Round 2 — Built from Ankit\'s Top Picks (#18 Dual Swatch BK + #02 bk. Signature):</strong> 20 fresh, agency-grade flat vector logos grouped into Fusion (6), bk. Wordmarks (8), and Geometric Swatch Marks (6). Tap any card to preview on Phone + 3-App Headers + Physical Swatch Card.',
+      top20: '<strong>Round 1 Flagship 20:</strong> Earlier curated options including Ankit\'s initial picks (#18 Dual Swatch BK and #02 bk. Signature).',
+      all: '<strong>Complete 55-Logo Studio Archive:</strong> All 20 Round 2 vectors + all 35 Round 1 concepts in one place.',
+      unicorn: '<strong>Unicorn &amp; Minimal Direction:</strong> Clean startup wordmarks &amp; non-literal brand marks built to sit alongside Myntra, Nykaa &amp; Zepto.',
+      swatch: '<strong>Swatch &amp; Pantone Craft Direction:</strong> Instant Hyderabad matching-center identity — Pantone chips, fan decks, grommet tags &amp; verified swatches.',
+      heritage: '<strong>Heritage Indian Direction:</strong> Atelier serif monograms, Kanjivaram korvai weaves, zari knots &amp; peacock swatch motifs.',
       swatches: '<strong>Physical Countertop Swatch Systems:</strong> Real-world swatch binders &amp; counter easels that sit on boutique desks across Hyderabad.',
     };
 
-    let activeFilter = 'top20';
+    const urlTab = new URLSearchParams(window.location.search).get('tab');
+    let activeFilter = FILTERS.some(f => f.key === urlTab) ? urlTab : 'round2';
     let picks = [];
     try {
       const saved = JSON.parse(localStorage.getItem('bk_logo_picks') || '[]');
@@ -906,6 +1261,7 @@
       const bar = document.getElementById('filterBar');
       bar.innerHTML = FILTERS.map(f => `
         <button type="button" class="pill-btn ${activeFilter === f.key ? 'active' : ''}" onclick="setFilter('${f.key}')">
+          ${f.isNew ? '<span class="pill-new">NEW</span>' : ''}
           <span>${f.label}</span>
           <span class="pill-count font-mono">${f.count}</span>
         </button>
@@ -916,6 +1272,36 @@
       activeFilter = key;
       renderAll();
       window.scrollTo({ top: 180, behavior: 'smooth' });
+    }
+
+    function renderCard(l) {
+      const catLabels = { unicorn: 'Unicorn Minimal', heritage: 'Heritage Indian', swatch: 'Swatch & Craft', vector: 'Clean Vector' };
+      const rank = picks.indexOf(l.id);
+      const isPicked = rank >= 0;
+      const badgeHtml = l.ankitPick
+        ? `<span class="badge-ankit">✓ Ankit R1 Pick</span>`
+        : (l.directorPick ? `<span class="badge-top">★ Top Pick</span>` : '');
+
+      return `
+        <article class="logo-card ${isPicked ? 'picked' : ''}">
+          <div class="card-stage" onclick="openModal(${l.id})">
+            <span class="badge-num font-mono">${l.code}</span>
+            ${badgeHtml}
+            <button type="button" class="pick-btn" onclick="togglePick(${l.id}, event)" aria-label="Shortlist ${l.name}">
+              ${isPicked ? `★ #${rank + 1}` : '+ Pick'}
+            </button>
+            ${renderArt(l)}
+          </div>
+          <div class="card-body">
+            <div class="card-cat">${catLabels[l.cat]}</div>
+            <div class="card-name">${l.name}</div>
+            <p class="card-desc">${l.desc}</p>
+            <div class="card-foot">
+              <button type="button" class="preview-link" onclick="openModal(${l.id})">Live Phone &amp; Card Preview →</button>
+            </div>
+          </div>
+        </article>
+      `;
     }
 
     function renderGrid() {
@@ -935,38 +1321,32 @@
         return;
       }
 
+      if (activeFilter === 'round2') {
+        const groups = [
+          { key: 'fusion',    title: 'A. Fusion — Dual Swatch + bk. Combined', sub: '6 options merging #18 and #02' },
+          { key: 'wordmark',  title: 'B. bk. Signature Wordmarks',             sub: '8 clean startup typography plays' },
+          { key: 'swatchgeo', title: 'C. Geometric Swatch Marks',              sub: '6 Pantone-clean flat vector marks' },
+        ];
+        mount.innerHTML = groups.map(g => {
+          const items = LOGOS.filter(l => l.round2 && l.r2Group === g.key);
+          return `
+            <div class="group-head">
+              <h2 class="font-display">${g.title}</h2>
+              <span>${g.sub}</span>
+            </div>
+            <div class="logo-grid">${items.map(renderCard).join('')}</div>
+          `;
+        }).join('');
+        return;
+      }
+
       const list = LOGOS.filter(l => {
         if (activeFilter === 'top20') return l.top20;
         if (activeFilter === 'all') return true;
         return l.cat === activeFilter;
       });
 
-      const catLabels = { unicorn: 'Unicorn Minimal', heritage: 'Heritage Indian', swatch: 'Swatch & Craft', vector: 'v6.2 Vector' };
-
-      mount.innerHTML = `<div class="logo-grid">${list.map(l => {
-        const rank = picks.indexOf(l.id);
-        const isPicked = rank >= 0;
-        return `
-          <article class="logo-card ${isPicked ? 'picked' : ''}">
-            <div class="card-stage" onclick="openModal(${l.id})">
-              <span class="badge-num font-mono">${l.code}</span>
-              ${l.directorPick ? `<span class="badge-top">★ Top Pick</span>` : ''}
-              <button type="button" class="pick-btn" onclick="togglePick(${l.id}, event)" aria-label="Shortlist ${l.name}">
-                ${isPicked ? `★ #${rank + 1}` : '+ Pick'}
-              </button>
-              ${renderArt(l)}
-            </div>
-            <div class="card-body">
-              <div class="card-cat">${catLabels[l.cat]}</div>
-              <div class="card-name">${l.name}</div>
-              <p class="card-desc">${l.desc}</p>
-              <div class="card-foot">
-                <button type="button" class="preview-link" onclick="openModal(${l.id})">Live Phone Preview →</button>
-              </div>
-            </div>
-          </article>
-        `;
-      }).join('')}</div>`;
+      mount.innerHTML = `<div class="logo-grid">${list.map(renderCard).join('')}</div>`;
     }
 
     function renderDock() {
@@ -1016,32 +1396,50 @@
                   <span>Instagram</span>
                 </div>
                 <div class="phone-app">
-                  <div class="phone-icon" style="background:#3C006B;color:#fff;font-weight:800;font-size:15px;">zepto</div>
+                  <div class="phone-icon" style="background:#3C006B;color:#fff;font-weight:800;font-size:14px;">zepto</div>
                   <span>Zepto</span>
                 </div>
               </div>
             </div>
             <div>
-              <div class="mockup-label">2. Live App Headers (Buyer &amp; Hub Ops)</div>
-              <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+              <div class="mockup-label">2. Full 3-App Ecosystem Headers</div>
+              <div style="display:flex;flex-direction:column;gap:7px;margin-top:8px;">
                 <div class="lockup-light">
                   <div class="lockup-brand">
                     <div class="lockup-icon">${renderArt(l)}</div>
                     <span class="lockup-word font-display">Boutique<span style="color:#5A1226;">Kart</span></span>
                   </div>
-                  <span class="lockup-tag font-mono" style="background:#F7F2EA;color:#5E564F;border:1px solid #E3D9CB;">BUYER APP</span>
+                  <span class="lockup-tag font-mono" style="background:#F7F2EA;color:#5E564F;border:1px solid #E3D9CB;">BUYER</span>
                 </div>
                 <div class="lockup-maroon">
                   <div class="lockup-brand">
                     <div class="lockup-icon">${renderArt(l)}</div>
                     <span class="lockup-word font-display">Boutique<span style="color:#F5E1B8;">Kart</span></span>
                   </div>
-                  <span class="lockup-tag font-mono" style="background:#F5E1B8;color:#3F0A19;">HUB OPS</span>
+                  <span class="lockup-tag font-mono" style="background:#F5E1B8;color:#3F0A19;">MILL · HUB OPS</span>
                 </div>
               </div>
             </div>
           </div>
         </div>
+
+        <div class="swatch-print-preview">
+          <div style="flex:1;min-width:200px;">
+            <div class="mockup-label" style="margin-bottom:6px;">3. Printed on Countertop Swatch Card</div>
+            <div class="swatch-strip-demo">
+              <div class="swatch-cloth-chip"></div>
+              <div style="flex:1;min-width:0;">
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <div style="width:20px;height:20px;border-radius:5px;overflow:hidden;flex-shrink:0;">${renderArt(l)}</div>
+                  <span class="font-display" style="font-size:13px;font-weight:700;color:#1E1A17;">BoutiqueKart</span>
+                </div>
+                <div class="font-mono" style="font-size:11px;font-weight:700;color:#5A1226;margin-top:3px;">BK-MRN-104 · Bridal Maroon</div>
+                <div style="font-size:10.5px;color:#5E564F;">2×2 Rubia · 135 GSM · Exact Fall + Lining Match</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <p style="margin:0;font-size:13.5px;color:var(--muted);background:#fff;padding:12px 14px;border-radius:12px;border:1px solid var(--border);">
           <strong style="color:var(--ink);">Why it works:</strong> ${l.desc}
         </p>
@@ -1069,12 +1467,12 @@
     }
 
     function buildVoteMessage() {
-      if (picks.length === 0) return 'Hey Dheeraj! Checking the BoutiqueKart Logo Studio: ' + window.location.href;
+      if (picks.length === 0) return 'Hey! Checking BoutiqueKart Logo Studio (Round 2): ' + window.location.href;
       const lines = picks.map((id, i) => {
         const l = LOGOS.find(x => x.id === id);
         return `${i + 1}. ${l.code} — ${l.name}`;
       });
-      return `*BoutiqueKart Official Logo — My Top Picks*\n\n${lines.join('\n')}\n\nReviewed on: ${window.location.href}`;
+      return `*BoutiqueKart Official Logo — Round 2 Picks*\n\n${lines.join('\n')}\n\nReviewed on: ${window.location.href}`;
     }
 
     function shareWhatsApp() {
