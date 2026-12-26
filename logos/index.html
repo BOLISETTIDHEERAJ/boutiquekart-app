@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Boutiquekart — Round 3 Industry-Native Brand Studio</title>
-  <meta name="description" content="Round 3: Real Indian shade-card & cloth-matching logo system for Boutiquekart — zero Blinkit look, zero darzi clipart, tested live on App Icons, Delivery Bags, Shop Stickers & Swatch Cards." />
-  <meta property="og:title" content="Boutiquekart — Official Brand Identity Finalists" />
-  <meta property="og:description" content="Born from real Indian textile shade cards · Pinked Interlock, Thaan B, Shade Card B & Waterfall Three · Live App, Delivery Bag & Swatch Card Previews" />
+  <title>Boutiquekart — Round 3 Heritage Maroon Brand Studio</title>
+  <meta name="description" content="Round 3: Heritage Maroon (#5A1226) logo system born from real Indian fabric shade cards — zero Blinkit look, zero darzi clipart, tested live on App Icons, Delivery Bags, Shop Stickers & Swatch Cards." />
+  <meta property="og:title" content="Boutiquekart — Official Brand Identity Finalists (Heritage Maroon)" />
+  <meta property="og:description" content="Born from real Indian textile shade cards · Pinked Interlock, Thaan B, Shade Card B & Waterfall Three in Heritage Maroon · Live App, Delivery Bag & Swatch Card Previews" />
   <link rel="icon" href="../favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,15 +16,15 @@
       --cardstock: #F4F1EA;
       --paper: #FAF8F3;
       --card: #FFFFFF;
-      --border: #E2DDD2;
-      --border-strong: #CEC7B8;
+      --border: #E3DDD3;
+      --border-strong: #CFC7B9;
       --ink: #161615;
-      --muted: #5A5852;
+      --muted: #5A5650;
+      --brand: #5A1226;
+      --brand-dark: #3B0917;
+      --brand-soft: #F7EAEF;
       --rama: #0C5B5A;
-      --rama-dark: #073E3D;
-      --rama-soft: #E5F1F0;
-      --maroon: #5A1226;
-      --zari: #E6C78A;
+      --zari: #F5E1B8;
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -41,9 +41,9 @@
     .font-display { font-family: 'Fraunces', Georgia, serif; }
     .font-mono { font-family: 'JetBrains Mono', monospace; }
 
-    /* Masthead — Rama Green Brand Anchor */
+    /* Masthead — Heritage Maroon #5A1226 Primary Brand Anchor */
     .masthead {
-      background: linear-gradient(155deg, #0C5B5A 0%, #073938 100%);
+      background: linear-gradient(155deg, #5A1226 0%, #3A0917 100%);
       color: #fff;
       padding: 20px 16px 26px;
       border-bottom: 3px solid var(--zari);
@@ -62,9 +62,9 @@
       gap: 8px;
       padding: 4px 11px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      color: #E6F4F3;
+      background: rgba(245, 225, 184, 0.14);
+      border: 1px solid rgba(245, 225, 184, 0.34);
+      color: var(--zari);
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 0.08em;
@@ -72,17 +72,17 @@
     }
     .ankit-share-btn {
       min-height: 36px;
-      padding: 0 13px;
+      padding: 0 14px;
       border-radius: 999px;
-      border: 1px solid rgba(230, 199, 138, 0.55);
-      background: rgba(230, 199, 138, 0.16);
-      color: #FAF3E3;
+      border: 1px solid rgba(245, 225, 184, 0.55);
+      background: rgba(245, 225, 184, 0.16);
+      color: #FFF7E8;
       font-family: inherit;
       font-size: 12px;
       font-weight: 700;
       cursor: pointer;
     }
-    .ankit-share-btn:hover { background: rgba(230, 199, 138, 0.28); }
+    .ankit-share-btn:hover { background: rgba(245, 225, 184, 0.28); }
     .hero-title {
       margin: 12px 0 8px;
       font-size: clamp(25px, 4.6vw, 39px);
@@ -97,12 +97,7 @@
       color: rgba(255, 255, 255, 0.86);
       font-size: 14px;
     }
-    .hero-stats {
-      margin-top: 15px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .hero-stats { margin-top: 15px; display: flex; flex-wrap: wrap; gap: 8px; }
     .stat-pill {
       display: inline-flex;
       align-items: center;
@@ -153,12 +148,12 @@
       align-items: center;
       gap: 6px;
     }
-    .pill-btn:hover { border-color: var(--rama); color: var(--ink); }
+    .pill-btn:hover { border-color: var(--brand); color: var(--ink); }
     .pill-btn.active {
-      background: var(--rama);
-      border-color: var(--rama);
+      background: var(--brand);
+      border-color: var(--brand);
       color: #fff;
-      box-shadow: 0 4px 12px rgba(12, 91, 90, 0.22);
+      box-shadow: 0 4px 12px rgba(90, 18, 38, 0.24);
     }
     .pill-new {
       font-size: 9.5px;
@@ -167,7 +162,7 @@
       padding: 2px 6px;
       border-radius: 999px;
       background: var(--zari);
-      color: #161615;
+      color: #3B0917;
       text-transform: uppercase;
     }
     .pill-count {
@@ -177,17 +172,14 @@
       background: rgba(22, 22, 21, 0.08);
       color: inherit;
     }
-    .pill-btn.active .pill-count {
-      background: rgba(255, 255, 255, 0.2);
-      color: #fff;
-    }
+    .pill-btn.active .pill-count { background: rgba(245, 225, 184, 0.22); color: var(--zari); }
 
     /* Main Container */
     .container { max-width: 1120px; margin: 0 auto; padding: 18px 14px 28px; }
     .section-note {
       background: var(--paper);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--rama);
+      border-left: 4px solid var(--brand);
       border-radius: 14px;
       padding: 13px 16px;
       margin-bottom: 18px;
@@ -202,7 +194,7 @@
       align-items: baseline;
       justify-content: space-between;
       gap: 10px;
-      margin: 24px 0 12px;
+      margin: 26px 0 12px;
       padding-bottom: 6px;
       border-bottom: 1px solid var(--border-strong);
       flex-wrap: wrap;
@@ -220,7 +212,7 @@
       overflow: hidden;
       box-shadow: 0 14px 32px -18px rgba(22, 22, 21, 0.16);
     }
-    .pitch-card.picked { border-color: var(--rama); box-shadow: 0 0 0 2px rgba(12, 91, 90, 0.22); }
+    .pitch-card.picked { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(90, 18, 38, 0.22); }
     .pitch-top {
       display: grid;
       grid-template-columns: 1fr;
@@ -242,21 +234,15 @@
       cursor: pointer;
     }
     .pitch-art-box img { width: 92%; height: 92%; object-fit: contain; border-radius: 22%; }
-    .pitch-meta-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
+    .pitch-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
     .pitch-kicker {
       display: inline-flex;
       align-items: center;
       gap: 6px;
       padding: 4px 10px;
       border-radius: 999px;
-      background: var(--rama-soft);
-      color: var(--rama-dark);
+      background: var(--brand-soft);
+      color: var(--brand-dark);
       font-size: 11px;
       font-weight: 800;
       letter-spacing: 0.04em;
@@ -264,12 +250,7 @@
     }
     .pitch-title { margin: 8px 0 6px; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; }
     .pitch-why { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
-    .pitch-realworld {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      padding: 16px 18px 18px;
-    }
+    .pitch-realworld { display: grid; grid-template-columns: 1fr; gap: 12px; padding: 16px 18px 18px; }
     @media (min-width: 780px) { .pitch-realworld { grid-template-columns: repeat(3, 1fr); } }
     .rw-tile {
       background: var(--paper);
@@ -280,52 +261,22 @@
       flex-direction: column;
       gap: 8px;
     }
-    .rw-label {
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: 0.07em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
+    .rw-label { font-size: 10px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); }
 
-    /* Wordmark & App Lockups (Boutiquekart — capital B, lowercase k) */
-    .wm-lockup {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .wm-icon {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      overflow: hidden;
-      flex-shrink: 0;
-      background: #fff;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
-    }
+    /* Wordmark & App Lockups */
+    .wm-lockup { display: inline-flex; align-items: center; gap: 10px; }
+    .wm-icon { width: 34px; height: 34px; border-radius: 9px; overflow: hidden; flex-shrink: 0; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
     .wm-icon img { width: 100%; height: 100%; object-fit: cover; }
-    .wm-text {
-      font-size: 19px;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      color: var(--ink);
-    }
-    .wm-suffix { font-weight: 500; color: var(--muted); margin-left: 4px; font-size: 15px; }
+    .wm-text { font-size: 19px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); }
 
-    /* Delivery Bag & Shop Sticker CSS Mockups */
-    .bag-scene {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      justify-content: center;
-      padding: 6px 0;
-    }
+    /* Delivery Bag & Shop Sticker Mockups */
+    .bag-scene { display: flex; align-items: center; gap: 12px; justify-content: center; padding: 6px 0; }
     .bag-body {
       width: 96px;
       height: 106px;
       border-radius: 6px 6px 10px 10px;
-      background: linear-gradient(160deg, #E5DAC6 0%, #D5C6AB 100%);
-      border: 1.5px solid #BEA988;
+      background: linear-gradient(160deg, #ECE3D3 0%, #DFD1BC 100%);
+      border: 1.5px solid #C5B397;
       position: relative;
       display: flex;
       flex-direction: column;
@@ -340,22 +291,22 @@
       top: -14px;
       width: 34px;
       height: 14px;
-      border: 3px solid #7E6B4F;
+      border: 3px solid #5A1226;
       border-bottom: none;
       border-radius: 16px 16px 0 0;
     }
     .bag-logo { width: 38px; height: 38px; border-radius: 9px; overflow: hidden; }
     .bag-logo img { width: 100%; height: 100%; object-fit: cover; }
     .bag-word { font-size: 9px; font-weight: 800; color: #161615; letter-spacing: -0.02em; }
-    .bag-sub { font-size: 7px; font-weight: 700; color: #0C5B5A; letter-spacing: 0.06em; text-transform: uppercase; }
+    .bag-sub { font-size: 7px; font-weight: 700; color: #5A1226; letter-spacing: 0.06em; text-transform: uppercase; }
 
     .sticker-circle {
       width: 92px;
       height: 92px;
       border-radius: 50%;
-      background: #0C5B5A;
+      background: #5A1226;
       border: 3px solid #FAF8F3;
-      outline: 1.5px solid #0C5B5A;
+      outline: 1.5px solid #5A1226;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -363,19 +314,15 @@
       gap: 4px;
       color: #fff;
       text-align: center;
-      box-shadow: 0 8px 16px -8px rgba(12,91,90,0.45);
+      box-shadow: 0 8px 16px -8px rgba(90,18,38,0.45);
     }
     .sticker-logo { width: 34px; height: 34px; border-radius: 8px; overflow: hidden; background: #fff; }
     .sticker-logo img { width: 100%; height: 100%; object-fit: cover; }
     .sticker-word { font-size: 8.5px; font-weight: 800; letter-spacing: -0.01em; }
-    .sticker-tag { font-size: 6.5px; opacity: 0.85; text-transform: uppercase; letter-spacing: 0.06em; }
+    .sticker-tag { font-size: 6.5px; color: #F5E1B8; text-transform: uppercase; letter-spacing: 0.06em; }
 
     /* Standard Logo Grid */
-    .logo-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
+    .logo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     @media (min-width: 680px) { .logo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
     @media (min-width: 1024px) { .logo-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; } }
 
@@ -388,15 +335,8 @@
       flex-direction: column;
       transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
     }
-    .logo-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 26px -12px rgba(22, 22, 21, 0.16);
-      border-color: var(--border-strong);
-    }
-    .logo-card.picked {
-      border-color: var(--rama);
-      box-shadow: 0 0 0 2px rgba(12, 91, 90, 0.2), 0 12px 24px -10px rgba(12, 91, 90, 0.22);
-    }
+    .logo-card:hover { transform: translateY(-2px); box-shadow: 0 12px 26px -12px rgba(22, 22, 21, 0.16); border-color: var(--border-strong); }
+    .logo-card.picked { border-color: var(--brand); box-shadow: 0 0 0 2px rgba(90, 18, 38, 0.2), 0 12px 24px -10px rgba(90, 18, 38, 0.22); }
     .card-stage {
       position: relative;
       aspect-ratio: 1 / 1;
@@ -408,13 +348,7 @@
       cursor: pointer;
       overflow: hidden;
     }
-    .card-stage img {
-      width: 84%;
-      height: 84%;
-      object-fit: contain;
-      border-radius: 22%;
-      transition: transform 0.2s ease;
-    }
+    .card-stage img { width: 84%; height: 84%; object-fit: contain; border-radius: 22%; transition: transform 0.2s ease; }
     .logo-card:hover .card-stage img { transform: scale(1.045); }
 
     .badge-num {
@@ -434,19 +368,6 @@
       left: 10px;
       padding: 3px 8px;
       border-radius: 999px;
-      background: #0C5B5A;
-      color: #fff;
-      font-size: 9.5px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-    .badge-maroon {
-      position: absolute;
-      bottom: 10px;
-      left: 10px;
-      padding: 3px 8px;
-      border-radius: 999px;
       background: #5A1226;
       color: #FAF3E3;
       font-size: 9.5px;
@@ -454,15 +375,14 @@
       letter-spacing: 0.04em;
       text-transform: uppercase;
     }
-    .badge-top {
+    .badge-rama {
       position: absolute;
       bottom: 10px;
       left: 10px;
       padding: 3px 8px;
       border-radius: 999px;
-      background: #FBF4E4;
-      border: 1px solid #DFC080;
-      color: #7A510A;
+      background: #0C5B5A;
+      color: #fff;
       font-size: 9.5px;
       font-weight: 800;
       letter-spacing: 0.04em;
@@ -488,47 +408,28 @@
       justify-content: center;
       gap: 4px;
     }
-    .pick-btn:hover { border-color: var(--rama); color: var(--rama); }
-    .logo-card.picked .pick-btn, .pitch-pick-btn.picked {
-      background: var(--rama);
-      border-color: var(--rama);
-      color: #fff;
-    }
+    .pick-btn:hover { border-color: var(--brand); color: var(--brand); }
+    .logo-card.picked .pick-btn, .pitch-pick-btn.picked { background: var(--brand); border-color: var(--brand); color: var(--zari); }
     .pitch-pick-btn {
       min-height: 38px;
       padding: 0 14px;
       border-radius: 10px;
-      border: 1.5px solid var(--rama);
+      border: 1.5px solid var(--brand);
       background: #fff;
-      color: var(--rama);
+      color: var(--brand);
       font-family: inherit;
       font-size: 12.5px;
       font-weight: 800;
       cursor: pointer;
     }
 
-    .card-body {
-      padding: 11px 12px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      flex: 1;
-      border-top: 1px solid #EDE9DF;
-    }
-    .card-cat { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--rama); }
+    .card-body { padding: 11px 12px 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; border-top: 1px solid #EDE9DF; }
+    .card-cat { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand); }
+    .card-cat.rama { color: var(--rama); }
     .card-name { font-size: 14.5px; font-weight: 800; color: var(--ink); line-height: 1.25; }
     .card-desc { font-size: 12px; color: var(--muted); line-height: 1.4; margin: 0; }
     .card-foot { margin-top: auto; padding-top: 8px; }
-    .preview-link {
-      border: none;
-      background: transparent;
-      padding: 0;
-      color: var(--rama);
-      font-family: inherit;
-      font-size: 11.5px;
-      font-weight: 700;
-      cursor: pointer;
-    }
+    .preview-link { border: none; background: transparent; padding: 0; color: var(--brand); font-family: inherit; font-size: 11.5px; font-weight: 700; cursor: pointer; }
     .preview-link:hover { text-decoration: underline; }
 
     /* Swatch & Real Market Ref Grid */
@@ -544,9 +445,7 @@
     /* Sticky Shortlist Dock */
     .dock {
       position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
+      left: 0; right: 0; bottom: 0;
       z-index: 40;
       background: #161615;
       color: #fff;
@@ -554,222 +453,87 @@
       padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
       box-shadow: 0 -10px 30px rgba(22, 22, 21, 0.34);
     }
-    .dock-inner {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
+    .dock-inner { max-width: 1120px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
     .dock-left { display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1; }
     .dock-chips { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .dock-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 4px 8px;
-      border-radius: 999px;
-      background: rgba(230, 199, 138, 0.16);
-      border: 1px solid rgba(230, 199, 138, 0.38);
-      color: var(--zari);
-      font-size: 11.5px;
-      font-weight: 700;
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 4px 8px; border-radius: 999px;
+      background: rgba(245, 225, 184, 0.16); border: 1px solid rgba(245, 225, 184, 0.38);
+      color: var(--zari); font-size: 11.5px; font-weight: 700;
     }
     .dock-chip button { border: none; background: none; color: #fff; cursor: pointer; padding: 0 2px; font-size: 13px; }
     .dock-empty { font-size: 12.5px; color: rgba(255, 255, 255, 0.8); }
     .dock-actions { display: flex; align-items: center; gap: 8px; }
     .btn-wa {
-      min-height: 42px;
-      padding: 0 16px;
-      border-radius: 11px;
-      border: none;
-      background: #16A34A;
-      color: #fff;
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 800;
-      cursor: pointer;
+      min-height: 42px; padding: 0 16px; border-radius: 11px; border: none;
+      background: #16A34A; color: #fff; font-family: inherit; font-size: 13px; font-weight: 800; cursor: pointer;
     }
     .btn-wa:disabled { opacity: 0.45; cursor: not-allowed; }
     .btn-copy {
-      min-height: 42px;
-      padding: 0 13px;
-      border-radius: 11px;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      background: rgba(255, 255, 255, 0.08);
-      color: #fff;
-      font-family: inherit;
-      font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
+      min-height: 42px; padding: 0 13px; border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.25); background: rgba(255, 255, 255, 0.08);
+      color: #fff; font-family: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
     }
 
     /* Live Preview Modal */
     .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 60;
-      background: rgba(22, 22, 21, 0.74);
-      backdrop-filter: blur(6px);
-      display: none;
-      align-items: flex-end;
-      justify-content: center;
+      position: fixed; inset: 0; z-index: 60;
+      background: rgba(22, 22, 21, 0.74); backdrop-filter: blur(6px);
+      display: none; align-items: flex-end; justify-content: center;
     }
     @media (min-width: 640px) { .modal-backdrop { align-items: center; padding: 18px; } }
     .modal-backdrop.open { display: flex; }
     .modal {
-      width: 100%;
-      max-width: 760px;
-      max-height: 92dvh;
-      overflow-y: auto;
-      background: var(--paper);
-      border-radius: 22px 22px 0 0;
-      border: 1px solid var(--border);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      width: 100%; max-width: 760px; max-height: 92dvh; overflow-y: auto;
+      background: var(--paper); border-radius: 22px 22px 0 0;
+      border: 1px solid var(--border); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
     }
     @media (min-width: 640px) { .modal { border-radius: 22px; } }
     .modal-head {
-      position: sticky;
-      top: 0;
-      z-index: 5;
-      background: #fff;
-      border-bottom: 1px solid var(--border);
-      padding: 14px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      position: sticky; top: 0; z-index: 5; background: #fff;
+      border-bottom: 1px solid var(--border); padding: 14px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
-    .modal-close {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--paper);
-      color: var(--ink);
-      font-size: 18px;
-      font-weight: 700;
-      cursor: pointer;
-    }
+    .modal-close { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--border); background: var(--paper); color: var(--ink); font-size: 18px; font-weight: 700; cursor: pointer; }
     .modal-body { padding: 16px; display: flex; flex-direction: column; gap: 14px; }
     .preview-row { display: grid; grid-template-columns: 1fr; gap: 12px; }
     @media (min-width: 600px) { .preview-row { grid-template-columns: 200px 1fr; } }
     .big-icon-box {
-      background: #EFECE5;
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      aspect-ratio: 1/1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
+      background: #EFECE5; border: 1px solid var(--border); border-radius: 18px;
+      aspect-ratio: 1/1; display: flex; align-items: center; justify-content: center; padding: 16px;
     }
     .big-icon-box img { width: 92%; height: 92%; object-fit: contain; border-radius: 22%; }
-    .mockup-panel {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 13px;
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
-    }
-    .mockup-label {
-      font-size: 10px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: var(--muted);
-    }
+    .mockup-panel { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 13px; display: flex; flex-direction: column; gap: 11px; }
+    .mockup-label { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
     .phone-dock {
-      background: linear-gradient(135deg, #212220, #343835);
-      border-radius: 14px;
-      padding: 12px 10px;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      text-align: center;
+      background: linear-gradient(135deg, #212220, #343835); border-radius: 14px;
+      padding: 12px 10px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; text-align: center;
     }
     .phone-app { display: flex; flex-direction: column; align-items: center; gap: 5px; }
-    .phone-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #fff;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.28);
-    }
+    .phone-icon { width: 48px; height: 48px; border-radius: 12px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.28); }
     .phone-icon img { width: 100%; height: 100%; object-fit: cover; }
     .phone-app span { font-size: 9.5px; color: rgba(255,255,255,0.9); font-weight: 600; max-width: 72px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
     .suite-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-    .suite-chip {
-      border-radius: 11px;
-      padding: 9px 8px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 5px;
-      text-align: center;
-      font-size: 11px;
-      font-weight: 700;
-    }
+    .suite-chip { border-radius: 11px; padding: 9px 8px; display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center; font-size: 11px; font-weight: 700; }
     .suite-chip .s-ico { width: 34px; height: 34px; border-radius: 8px; overflow: hidden; }
     .suite-chip .s-ico img { width: 100%; height: 100%; object-fit: cover; }
 
     .two-col-mock { display: grid; grid-template-columns: 1fr; gap: 12px; }
     @media (min-width: 600px) { .two-col-mock { grid-template-columns: 1fr 1fr; } }
-
     .shade-bar { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
-    .shade-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 4px 8px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: #fff;
-      font-size: 10.5px;
-      font-weight: 700;
-      cursor: pointer;
-    }
+    .shade-pill { display: inline-flex; align-items: center; gap: 5px; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--border-strong); background: #fff; font-size: 10.5px; font-weight: 700; cursor: pointer; }
     .shade-dot { width: 10px; height: 10px; border-radius: 50%; }
 
-    .modal-cta {
-      width: 100%;
-      min-height: 48px;
-      border-radius: 12px;
-      border: none;
-      background: var(--rama);
-      color: #fff;
-      font-family: inherit;
-      font-size: 14.5px;
-      font-weight: 800;
-      cursor: pointer;
-    }
+    .modal-cta { width: 100%; min-height: 48px; border-radius: 12px; border: none; background: var(--brand); color: #fff; font-family: inherit; font-size: 14.5px; font-weight: 800; cursor: pointer; }
     .modal-cta.picked { background: #161615; color: var(--zari); }
 
     .toast {
-      position: fixed;
-      top: 18px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 90;
-      background: #161615;
-      color: var(--zari);
-      padding: 10px 16px;
-      border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 700;
-      box-shadow: 0 10px 26px rgba(0,0,0,0.3);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.2s ease;
+      position: fixed; top: 18px; left: 50%; transform: translateX(-50%); z-index: 90;
+      background: #161615; color: var(--zari); padding: 10px 16px; border-radius: 999px;
+      font-size: 12.5px; font-weight: 700; box-shadow: 0 10px 26px rgba(0,0,0,0.3);
+      opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
     }
     .toast.show { opacity: 1; }
   </style>
@@ -779,18 +543,18 @@
   <header class="masthead">
     <div class="masthead-inner">
       <div class="mast-top">
-        <div class="eyebrow font-mono">BOUTIQUEKART · ROUND 3 BRAND STUDIO</div>
+        <div class="eyebrow font-mono">BOUTIQUEKART · HERITAGE MAROON BRAND STUDIO</div>
         <button type="button" class="ankit-share-btn" onclick="copyAnkitLink()">Copy Top-3 Pitch Link for Ankit →</button>
       </div>
-      <h1 class="hero-title">Born From <span>Real Indian Shade Cards</span></h1>
+      <h1 class="hero-title">Heritage Maroon × <span>Real Shade-Card DNA</span></h1>
       <p class="hero-sub">
-        Zero Blinkit <b>bk.</b> vibe, zero darzi clipart, zero generic jewellery logos. Built directly from real Surat/Pali fabric shade cards (pinked zig-zag cloth edges, stacked thaans, die-cut shade windows) with Claude Opus brand audit. Wordmark fixed to single-weight <b>Boutiquekart</b>.
+        Locked to our signature <b>Deep Heritage Maroon (#5A1226)</b> + Card-Stock White + Near-Black — zero Blinkit <b>bk.</b> vibe, zero darzi clipart, zero heavy jewellery gold. All 8 real Indian shade-card concepts rendered cleanly in Maroon (with Rama Green comparison below).
       </p>
       <div class="hero-stats">
-        <span class="stat-pill"><b>Top 3</b> Ankit Executive Pitch Mode</span>
-        <span class="stat-pill"><b>12</b> Industry-Native Marks (Rama Green + Maroon)</span>
+        <span class="stat-pill"><b>8</b> Heritage Maroon Shade-Card Marks</span>
+        <span class="stat-pill"><b>Top 3</b> Clean Ankit Pitch Mode</span>
+        <span class="stat-pill"><b>8</b> Rama Green Comparisons</span>
         <span class="stat-pill"><b>20</b> Non-Blinkit Agency Marks</span>
-        <span class="stat-pill"><b>6</b> Real Market Shade Cards</span>
       </div>
     </div>
   </header>
@@ -807,7 +571,7 @@
   <div class="dock">
     <div class="dock-inner">
       <div class="dock-left">
-        <div id="dockContent" class="dock-empty">Tap <b>+ Pick</b> on up to 3–5 finalists to send your shortlist on WhatsApp.</div>
+        <div id="dockContent" class="dock-empty">Tap <b>+ Pick</b> on your favorite 1–3 finalists to send your shortlist on WhatsApp.</div>
       </div>
       <div class="dock-actions">
         <button type="button" class="btn-copy" onclick="copyPicks()">Copy</button>
@@ -820,7 +584,7 @@
     <div class="modal" role="dialog" aria-modal="true">
       <div class="modal-head">
         <div>
-          <div class="font-mono" id="mCode" style="font-size:11px;font-weight:700;color:var(--rama);"></div>
+          <div class="font-mono" id="mCode" style="font-size:11px;font-weight:700;color:var(--brand);"></div>
           <div id="mTitle" style="font-size:17px;font-weight:800;"></div>
         </div>
         <button type="button" class="modal-close" aria-label="Close preview" onclick="closeModal()">×</button>
@@ -833,49 +597,61 @@
 
   <script>
     const LOGOS = [
-      // === ROUND 3: INDUSTRY-NATIVE REAL SHADE-CARD SYSTEM (12 Marks — Rama Green + Heritage Maroon Compare) ===
-      { id: 201, code: 'S3-01', name: 'Pinked Interlock (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ankitTop3: true, claudeBet: '★ #1 Brand Bet',
-        img: 'img/cl-01-pinked-interlock.jpg',
-        desc: 'Two identical Rama Green cloth swatches meshing seamlessly along a pinked zig-zag edge. Says "exact shade match" in 0.2s — zero scissors, zero Blinkit, works as a 1-color stamp.' },
-      { id: 202, code: 'S3-02', name: 'Thaan B (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ankitTop3: true, claudeBet: '★ #2 Brand Bet',
-        img: 'img/cl-05-thaan-b.jpg',
-        desc: 'Two stacked folded fabric thaans viewed end-on — flat left spine + two thick rounded cloth folds naturally forming a bold B. Pure wholesale textile infrastructure.' },
-      { id: 203, code: 'S3-03', name: 'Waterfall Three (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ankitTop3: true, claudeBet: '★ #3 Brand Bet',
-        img: 'img/cl-06-waterfall-three.jpg',
-        desc: 'Three overlapping pinked-edge cloth tiers stepping across 3 tints of Rama Green (no clunky hanger). Directly echoes Surat waterfall swatch cards.' },
-      { id: 204, code: 'S3-04', name: 'Match Window (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama',
-        img: 'img/cl-03-match-window.jpg',
-        desc: 'Card-stock die-cut window laid directly over a pinked cloth cut — exact same Rama Green inside and outside the window. Pure "lay it over, it matches" logic.' },
-      { id: 205, code: 'S3-05', name: 'Shade Card B (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama',
-        img: 'img/cl-02-shadecard-b.jpg',
-        desc: 'Bold sturdy Rama Green B block with die-cut counter windows. Calm, authoritative B2B tech presence.' },
-      { id: 206, code: 'S3-06', name: 'Fall Arrow (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama',
-        img: 'img/cl-07-fall-arrow.jpg',
-        desc: 'A single saree-fall strip with a pinked tail folded cleanly at 45° into a forward delivery chevron — speed + cloth without a cheesy scooter.' },
-      { id: 207, code: 'S3-07', name: 'The Missing Shade (2×3 Grid)', cat: 'shade', r3Native: true, r3Group: 'rama',
-        img: 'img/cl-08-missing-shade.jpg',
-        desc: '2×3 Indian shade-card chip layout (not 2×2 Microsoft) with 5 quiet chips and 1 saturated Rama Green chip sliding into slot #6: "We find the exact shade nobody else has."' },
-      { id: 208, code: 'S3-08', name: 'Tacked Chip (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama',
-        img: 'img/cl-04-tacked-chip.jpg',
-        desc: 'Single pinked-edge cloth swatch stamped with a crisp white confirmation tick — "Shade Confirmed, Zero Returns."' },
-
-      // Heritage Maroon Side-by-Side Colorway Comparison
-      { id: 209, code: 'S3-09', name: 'Pinked Interlock (Maroon)', cat: 'shade', r3Native: true, r3Group: 'maroon', maroonBadge: 'Maroon Compare',
+      // === PRIMARY: ALL 8 REAL SHADE-CARD CONCEPTS IN DEEP HERITAGE MAROON (#5A1226) ===
+      { id: 209, code: 'M3-01', name: 'Pinked Interlock', cat: 'shade', r3Native: true, r3Group: 'maroon', ankitTop3: true, claudeBet: '★ #1 Brand Bet',
         img: 'img/cl-09-maroon-interlock.jpg',
-        desc: 'Heritage Maroon square swatch split cleanly down the center by a razor-sharp pinked interlock seam. Insanely crisp framing at 24px!' },
-      { id: 210, code: 'S3-10', name: 'Shade Card B (Maroon)', cat: 'shade', r3Native: true, r3Group: 'maroon', maroonBadge: 'Maroon Compare',
-        img: 'img/cl-10-maroon-shadecard-b.jpg',
-        desc: 'Solid Heritage Maroon B with crisp rectangular die-cut shade-card windows — reads as a swatch card AND a strong B simultaneously.' },
-      { id: 211, code: 'S3-11', name: 'Thaan B (Maroon)', cat: 'shade', r3Native: true, r3Group: 'maroon', maroonBadge: 'Maroon Compare',
+        desc: 'Square Heritage Maroon cloth swatch split cleanly by a razor-sharp pinked zig-zag seam. Says "exact shade match" in 0.2s — zero scissors, zero Blinkit, razor-sharp at 16px.' },
+      { id: 211, code: 'M3-02', name: 'Thaan B (Folded Bolts)', cat: 'shade', r3Native: true, r3Group: 'maroon', ankitTop3: true, claudeBet: '★ #2 Brand Bet',
         img: 'img/cl-11-maroon-thaan-b.jpg',
-        desc: 'Twin stacked folded cloth bolts viewed end-on in crisp ivory over deep Heritage Maroon — unmistakable fabric-roll B.' },
-      { id: 212, code: 'S3-12', name: 'Waterfall Three (Maroon)', cat: 'shade', r3Native: true, r3Group: 'maroon', maroonBadge: 'Maroon Compare',
+        desc: 'Two stacked folded cloth thaans viewed end-on in crisp ivory on Heritage Maroon — naturally forming a bold sculptural B. Pure Surat-to-Hyderabad wholesale authority.' },
+      { id: 210, code: 'M3-03', name: 'Shade Card B', cat: 'shade', r3Native: true, r3Group: 'maroon', ankitTop3: true, claudeBet: '★ #3 Brand Bet',
+        img: 'img/cl-10-maroon-shadecard-b.jpg',
+        desc: 'Solid Heritage Maroon slab B with crisp rectangular die-cut shade-card windows as its inner counters — reads as a shade card first, a bold B second.' },
+      { id: 212, code: 'M3-04', name: 'Waterfall Three', cat: 'shade', r3Native: true, r3Group: 'maroon', claudeBet: '★ #4 Strong Pick',
         img: 'img/cl-12-maroon-waterfall.jpg',
-        desc: 'Three pinked-edge cloth tiers stepping cleanly from Deep Maroon → Sindoor → Blush Rose.' },
+        desc: 'Three overlapping pinked-edge cloth tiers stepping across Deep Maroon → Sindoor → Blush Rose. Directly echoes real Surat waterfall swatch books (no clunky hanger).' },
+      { id: 213, code: 'M3-05', name: 'Match Window', cat: 'shade', r3Native: true, r3Group: 'maroon',
+        img: 'img/cl-13-maroon-window.jpg',
+        desc: 'Crisp white card-stock die-cut window laid directly over a pinked Heritage Maroon cloth swatch — exact same maroon inside and outside the window.' },
+      { id: 215, code: 'M3-06', name: 'Fall Arrow', cat: 'shade', r3Native: true, r3Group: 'maroon',
+        img: 'img/cl-15-maroon-arrow.jpg',
+        desc: 'A single saree-fall strip with a pinked tail folded cleanly at 45° into a forward arrow — signals 2-hour fabric delivery without a cheesy scooter.' },
+      { id: 216, code: 'M3-07', name: 'The Missing Shade (2×3)', cat: 'shade', r3Native: true, r3Group: 'maroon',
+        img: 'img/cl-16-maroon-missing.jpg',
+        desc: '2×3 Indian shade-card chip layout with 5 warm-grey chips and 1 saturated Heritage Maroon chip sliding into slot #6: "We find the exact shade nobody else has."' },
+      { id: 214, code: 'M3-08', name: 'Tacked Chip', cat: 'shade', r3Native: true, r3Group: 'maroon',
+        img: 'img/cl-14-maroon-tick.jpg',
+        desc: 'Single pinked-edge Heritage Maroon swatch stamped with a bold white confirmation tick — "Shade Confirmed, Zero Returns."' },
 
-      // === NON-BLINKIT AGENCY EXPLORATION (20 Studio Marks) ===
+      // === SECONDARY COMPARISON: CLAUDE'S RAMA GREEN (#0C5B5A) SYSTEM ===
+      { id: 201, code: 'R3-01', name: 'Pinked Interlock (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ramaBadge: 'Rama Compare',
+        img: 'img/cl-01-pinked-interlock.jpg',
+        desc: 'Rama Green full-width interlock strip comparison — Claude\'s alternative trade-shade palette.' },
+      { id: 202, code: 'R3-02', name: 'Thaan B (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ramaBadge: 'Rama Compare',
+        img: 'img/cl-05-thaan-b.jpg',
+        desc: 'Stacked folded bolts forming a bold B in Rama Green.' },
+      { id: 205, code: 'R3-03', name: 'Shade Card B (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ramaBadge: 'Rama Compare',
+        img: 'img/cl-02-shadecard-b.jpg',
+        desc: 'Solid Rama Green slab B comparison.' },
+      { id: 203, code: 'R3-04', name: 'Waterfall Three (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ramaBadge: 'Rama Compare',
+        img: 'img/cl-06-waterfall-three.jpg',
+        desc: 'Three pinked-edge cloth tiers stepping across 3 tints of Rama Green.' },
+      { id: 204, code: 'R3-05', name: 'Match Window (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ramaBadge: 'Rama Compare',
+        img: 'img/cl-03-match-window.jpg',
+        desc: 'Die-cut match window laid over pinked Rama Green cloth.' },
+      { id: 206, code: 'R3-06', name: 'Fall Arrow (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ramaBadge: 'Rama Compare',
+        img: 'img/cl-07-fall-arrow.jpg',
+        desc: 'Folded saree-fall delivery chevron in Rama Green.' },
+      { id: 207, code: 'R3-07', name: 'The Missing Shade (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ramaBadge: 'Rama Compare',
+        img: 'img/cl-08-missing-shade.jpg',
+        desc: '2×3 shade card grid with Rama Green sliding into slot #6.' },
+      { id: 208, code: 'R3-08', name: 'Tacked Chip (Rama Green)', cat: 'shade', r3Native: true, r3Group: 'rama', ramaBadge: 'Rama Compare',
+        img: 'img/cl-04-tacked-chip.jpg',
+        desc: 'Pinked Rama Green cloth swatch with confirmation tick.' },
+
+      // === NON-BLINKIT AGENCY STUDIO EXPLORATION (20 Marks in Heritage Maroon & Zari) ===
       { id: 301, code: 'AG-01', name: 'Architectural Ribbon B', cat: 'agency', r3Agency: true, claudeBet: 'Claude Top 5', img: 'img/r3-05.jpg',
-        desc: 'Sculptural folded cloth ribbon forming a solid, scalable uppercase B. Zero Blinkit vibe.' },
+        desc: 'Sculptural folded Heritage Maroon cloth ribbon forming a solid, scalable uppercase B. Zero Blinkit vibe.' },
       { id: 302, code: 'AG-02', name: 'Origami Saree Pleat', cat: 'agency', r3Agency: true, claudeBet: 'Claude Top 5', img: 'img/r3-01.jpg',
         desc: 'Real folded cloth behavior with sharp silhouette energy across Maroon, Sindoor & Zari.' },
       { id: 303, code: 'AG-03', name: '4-Card Pantone Fan', cat: 'agency', r3Agency: true, claudeBet: 'Claude Top 5', img: 'img/r3-09.jpg',
@@ -915,7 +691,7 @@
       { id: 320, code: 'AG-20', name: 'Golden Silk Drape Wave', cat: 'agency', r3Agency: true, img: 'img/r3-20.jpg',
         desc: 'Single continuous champagne-zari silk ribbon sweeping over deep wine.' },
 
-      // === ROUND 1 HIGHLIGHTS (Archived for reference) ===
+      // === ROUND 1 HIGHLIGHTS ===
       { id: 1,  code: '#01', name: 'Silk Fold B (R1)', cat: 'r1', r1Arch: true, img: 'img/logo-16.jpg', desc: 'Round 1 sculptural silk ribbon B.' },
       { id: 3,  code: '#03', name: 'Swatch Fan Deck (R1)', cat: 'r1', r1Arch: true, img: 'img/logo-27.jpg', sheet: 'img/sheet-27-swatchfan.jpg', desc: 'Round 1 three-swatch brass grommet fan.' },
       { id: 4,  code: '#04', name: 'Kanjivaram Korvai B (R1)', cat: 'r1', r1Arch: true, img: 'img/logo-21.jpg', desc: 'Round 1 South Indian temple-weave B.' },
@@ -926,13 +702,13 @@
 
     const REAL_REFS = [
       { title: '1. Surat Numbered Cloth-Grid Shade Card', img: 'img/ref-01-grid.jpg',
-        desc: 'Real cloth squares glued onto card-stock white with shade numbers — inspiration for "The Missing Shade" (S3-07) and "Shade Card B" (S3-05 / S3-10).' },
+        desc: 'Real cloth squares glued onto card-stock white with shade numbers — inspiration for "The Missing Shade" (M3-07) and "Shade Card B" (M3-03).' },
       { title: '2. Die-Cut Flap / Window Shade Card', img: 'img/ref-02-flaps.jpg',
-        desc: 'Cloth flaps folded through rectangular die-cut windows so boutiques slide the saree edge underneath — inspiration for "Match Window" (S3-04).' },
+        desc: 'Cloth flaps folded through rectangular die-cut windows so boutiques slide the saree edge underneath — inspiration for "Match Window" (M3-05).' },
       { title: '3. Vertical Waterfall Swatch Card', img: 'img/ref-03-waterfall.jpg',
-        desc: 'Overlapping fabric strips pasted top-to-bottom with white diagonal tack marks & handwritten shade codes — inspiration for "Waterfall Three" (S3-03 / S3-12) & "Tacked Chip" (S3-08).' },
+        desc: 'Overlapping fabric strips pasted top-to-bottom with white diagonal tack marks — inspiration for "Waterfall Three" (M3-04) & "Tacked Chip" (M3-08).' },
       { title: '4. Pinked Zig-Zag Edge Fabric Hanger', img: 'img/ref-04-hanger.jpg',
-        desc: 'Notice the zig-zag pinking-shear edge along the bottom of every real textile swatch so cloth never frays — direct DNA behind "Pinked Interlock" (S3-01 / S3-09)!' },
+        desc: 'Notice the zig-zag pinking-shear edge along the bottom of every real textile swatch so cloth never frays — direct DNA behind "Pinked Interlock" (M3-01)!' },
       { title: '5. Cotton Lining (Astar) 48-Shade Folder', img: 'img/ref-05-lining.jpg',
         desc: 'Standard Pali/Balotra matching-center lining card used daily across Hyderabad.' },
       { title: '6. Modern Magnetic Swatch Box', img: 'img/ref-06-magnetic.jpg',
@@ -947,27 +723,27 @@
     ];
 
     const FILTERS = [
-      { key: 'native',   label: 'Round 3 · Real Shade-Card Logic', count: LOGOS.filter(l => l.r3Native).length, isNew: true },
-      { key: 'ankit',    label: 'Top 3 Ankit Pitch View',          count: 3, isNew: true },
-      { key: 'agency',   label: 'Non-Blinkit Agency Marks',        count: LOGOS.filter(l => l.r3Agency).length },
-      { key: 'realrefs', label: 'Real Market Shade Cards',         count: REAL_REFS.length },
-      { key: 'swatches', label: 'Physical Swatch Mockups',         count: SWATCHES.length },
-      { key: 'r1',       label: 'Round 1 Highlights',              count: LOGOS.filter(l => l.r1Arch).length },
+      { key: 'native',   label: 'Round 3 · Heritage Maroon',   count: LOGOS.filter(l => l.r3Native).length, isNew: true },
+      { key: 'ankit',    label: 'Top 3 Ankit Pitch View',      count: 3, isNew: true },
+      { key: 'agency',   label: 'Non-Blinkit Agency Marks',    count: LOGOS.filter(l => l.r3Agency).length },
+      { key: 'realrefs', label: 'Real Market Shade Cards',     count: REAL_REFS.length },
+      { key: 'swatches', label: 'Physical Swatch Mockups',     count: SWATCHES.length },
+      { key: 'r1',       label: 'Round 1 Highlights',          count: LOGOS.filter(l => l.r1Arch).length },
     ];
 
     const NOTES = {
-      native: '<strong>Claude Opus + Real Market Logic Verdict:</strong> Instead of generic luxury shapes or Blinkit-style <b>bk.</b> letters, these 12 marks come directly from real Surat/Pali shade cards (pinked zig-zag cloth edge, stacked folded thaans, die-cut match windows). Compare <b>Rama Green (#0C5B5A)</b> vs <b>Heritage Maroon (#5A1226)</b> side-by-side — tap any card for Phone + 3-App + Delivery Bag + Shop Sticker + Swatch Card mockups.',
-      ankit: '<strong>Clean Executive Pitch View (Top 3 Finalists Only):</strong> Designed specifically for Ankit — zero 20-grid fatigue. Each finalist is shown live on the <b>Boutiquekart</b> wordmark (lowercase k, zero Blinkit vibe), <b>2-Hour Delivery Bag</b>, <b>Boutique Door Sticker</b>, and <b>3-App Suite (Boutiquekart / BQ Mill / BQ Hub)</b>.',
-      agency: '<strong>20 Non-Blinkit Studio Icons:</strong> Broader exploration across folded-ribbon B monograms, Pantone fans, and Indian heritage weaves. The 5 icons marked <b>Claude Top 5</b> survived brand-director scrutiny.',
-      realrefs: '<strong>Why We Built Round 3 This Way:</strong> These are 6 actual Indian wholesale shade cards from Surat, Pali/Balotra & matching centers. Every boutique sees pinked zig-zag cloth edges, die-cut windows & waterfall strips 100 times a day.',
+      native: '<strong>Heritage Maroon (#5A1226) × Real Indian Shade-Card System:</strong> All 8 industry-native flat marks (pinked zig-zag cloth edge, folded thaan bolts, die-cut shade windows, waterfall strips) in Dheeraj\'s signature Deep Heritage Maroon — zero gold clutter, zero Blinkit <b>bk.</b> vibe, 100% aligned with all 3 live v6.2 apps. Claude\'s Rama Green colorway is right below for side-by-side comparison.',
+      ankit: '<strong>Clean Executive Pitch View (Top 3 Heritage Maroon Finalists Only):</strong> Zero 20-grid fatigue — built straight for Ankit. Each finalist is shown live with the single-weight <b>Boutiquekart</b> wordmark, <b>3-App Suite (Boutiquekart / BQ Mill / BQ Hub)</b>, <b>2-Hour Delivery Bag</b>, <b>Shop Sticker</b>, and <b>Bridal Maroon #104 Swatch Card</b>.',
+      agency: '<strong>20 Non-Blinkit Studio Icons:</strong> Broader agency exploration in Heritage Maroon & Zari (folded ribbon B, origami pleat, Pantone fan, Kanjivaram arch). The 5 icons marked <b>Claude Top 5</b> survived strict brand scrutiny.',
+      realrefs: '<strong>Why We Built Round 3 This Way:</strong> These are 6 actual Indian wholesale shade cards from Surat, Pali/Balotra & matching centers. Every boutique sees pinked zig-zag edges, die-cut windows & waterfall strips 100 times a day.',
       swatches: '<strong>Physical Countertop Swatch Systems:</strong> Custom Boutiquekart swatch decks & counter easels that sit on boutique desks across Hyderabad.',
       r1: '<strong>Round 1 Non-Blinkit Highlights:</strong> Kept for reference.',
     };
 
     const SHADES = [
-      { code: 'SHADE #047', name: 'Rama Green',    hex: '#0C5B5A', fabric: '2×2 Rubia · 135 GSM' },
-      { code: 'SHADE #104', name: 'Bridal Maroon', hex: '#5A1226', fabric: 'Raw Silk · 110 GSM' },
-      { code: 'SHADE #019', name: 'Haldi Zari',    hex: '#D4942A', fabric: 'Cotton Lining · 95 GSM' },
+      { code: 'SHADE #104', name: 'Bridal Maroon', hex: '#5A1226', fabric: '2×2 Rubia · 135 GSM' },
+      { code: 'SHADE #047', name: 'Rama Green',    hex: '#0C5B5A', fabric: 'Raw Silk · 110 GSM' },
+      { code: 'SHADE #019', name: 'Haldi Zari',    hex: '#C4841D', fabric: 'Cotton Lining · 95 GSM' },
       { code: 'SHADE #082', name: 'Peacock Navy',  hex: '#16325C', fabric: 'Saree Fall · 2.25m' },
     ];
 
@@ -975,12 +751,12 @@
     let activeFilter = FILTERS.some(f => f.key === urlTab) ? urlTab : 'native';
     let picks = [];
     try {
-      const saved = JSON.parse(localStorage.getItem('bk_logo_picks_r3') || '[]');
+      const saved = JSON.parse(localStorage.getItem('bk_logo_picks_r3m') || '[]');
       if (Array.isArray(saved)) picks = saved.filter(id => LOGOS.some(l => l.id === id));
     } catch {}
 
     function savePicks() {
-      try { localStorage.setItem('bk_logo_picks_r3', JSON.stringify(picks)); } catch {}
+      try { localStorage.setItem('bk_logo_picks_r3m', JSON.stringify(picks)); } catch {}
     }
 
     function togglePick(id, ev) {
@@ -1017,8 +793,9 @@
       const isPicked = rank >= 0;
       const badge = l.claudeBet
         ? `<span class="badge-bet">${l.claudeBet}</span>`
-        : (l.maroonBadge ? `<span class="badge-maroon">${l.maroonBadge}</span>` : '');
-      const catLabel = l.r3Native ? (l.r3Group === 'maroon' ? 'Heritage Maroon Compare' : 'Rama Green · Industry Native') : (l.r3Agency ? 'Non-Blinkit Studio' : 'Round 1 Archive');
+        : (l.ramaBadge ? `<span class="badge-rama">${l.ramaBadge}</span>` : '');
+      const isRama = l.r3Group === 'rama';
+      const catLabel = l.r3Native ? (isRama ? 'Rama Green Compare' : 'Heritage Maroon · Industry Native') : (l.r3Agency ? 'Non-Blinkit Studio' : 'Round 1 Archive');
 
       return `
         <article class="logo-card ${isPicked ? 'picked' : ''}">
@@ -1029,7 +806,7 @@
             <img src="${l.img}" alt="${l.name}" loading="lazy" />
           </div>
           <div class="card-body">
-            <div class="card-cat">${catLabel}</div>
+            <div class="card-cat ${isRama ? 'rama' : ''}">${catLabel}</div>
             <div class="card-name">${l.name}</div>
             <p class="card-desc">${l.desc}</p>
             <div class="card-foot">
@@ -1042,15 +819,18 @@
 
     function renderAnkitPitch() {
       const top3 = [
-        { logo: LOGOS.find(l => l.id === 201), alt: LOGOS.find(l => l.id === 209), tag: 'FINALIST #1 · EXACT MATCH SYMBOL',
-          story: 'Two cloth pieces meshing perfectly along a real pinked zig-zag fabric seam. 100% ownable, zero letters, zero Blinkit confusion, works identically in Rama Green or Heritage Maroon.' },
-        { logo: LOGOS.find(l => l.id === 202), alt: LOGOS.find(l => l.id === 211), tag: 'FINALIST #2 · WHOLESALE THAAN MONOGRAM',
-          story: 'Two thick folded cloth bolts (thaans) stacked end-on naturally forming a bold B. Communicates serious Surat-to-Hyderabad supply infrastructure with effortless 16px recall.' },
-        { logo: LOGOS.find(l => l.id === 203), alt: LOGOS.find(l => l.id === 212), tag: 'FINALIST #3 · REAL WATERFALL SWATCH CARD',
-          story: 'Three overlapping pinked-edge cloth tiers stepping across exact shades. Instant recognition by every boutique & matching center — zero cheesy hanger or tailor clipart.' },
+        { logo: LOGOS.find(l => l.id === 209), alt: LOGOS.find(l => l.id === 212), altLabel: 'Also see Waterfall Three (M3-04) →',
+          tag: 'FINALIST #1 · EXACT SHADE MATCH SYMBOL',
+          story: 'Square Heritage Maroon cloth swatch split cleanly by a real pinked zig-zag edge. 100% ownable, zero Blinkit vibe, razor-sharp at 16px, and works as a 1-color box stamp.' },
+        { logo: LOGOS.find(l => l.id === 211), alt: LOGOS.find(l => l.id === 202), altLabel: 'Compare Rama Green (R3-02) →',
+          tag: 'FINALIST #2 · WHOLESALE THAAN MONOGRAM',
+          story: 'Two thick folded fabric bolts (thaans) stacked end-on in crisp ivory over Deep Heritage Maroon — naturally forming a bold B. Pure Surat-to-Hyderabad textile authority.' },
+        { logo: LOGOS.find(l => l.id === 210), alt: LOGOS.find(l => l.id === 213), altLabel: 'Also see Match Window (M3-05) →',
+          tag: 'FINALIST #3 · DIE-CUT SHADE CARD B',
+          story: 'Sturdy Heritage Maroon B slab whose two inner counters are crisp rectangular die-cut shade-card windows — reads as a fabric shade card first and a bold B second.' },
       ];
 
-      return `<div class="pitch-stack">${top3.map(({ logo, alt, tag, story }) => {
+      return `<div class="pitch-stack">${top3.map(({ logo, alt, altLabel, tag, story }) => {
         const rank = picks.indexOf(logo.id);
         const isPicked = rank >= 0;
         return `
@@ -1066,7 +846,7 @@
                     ${isPicked ? `★ Shortlisted (#${rank + 1})` : `+ Shortlist ${logo.code}`}
                   </button>
                 </div>
-                <h2 class="pitch-title">${logo.code} · ${logo.name.replace(' (Rama Green)', '')}</h2>
+                <h2 class="pitch-title">${logo.code} · ${logo.name}</h2>
                 <p class="pitch-why">${story}</p>
                 <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:#fff;padding:10px 14px;border-radius:12px;border:1px solid var(--border);">
                   <div class="wm-lockup">
@@ -1074,9 +854,9 @@
                     <span class="wm-text">Boutiquekart</span>
                   </div>
                   <span style="color:var(--border-strong);">|</span>
-                  <div class="wm-lockup" style="cursor:pointer;" onclick="openModal(${alt.id})" title="Click to preview Heritage Maroon variant">
+                  <div class="wm-lockup" style="cursor:pointer;" onclick="openModal(${alt.id})">
                     <div class="wm-icon"><img src="${alt.img}" alt="" /></div>
-                    <span style="font-size:12px;font-weight:700;color:#5A1226;">Also see Maroon (${alt.code}) →</span>
+                    <span style="font-size:12px;font-weight:700;color:#5A1226;">${altLabel}</span>
                   </div>
                 </div>
               </div>
@@ -1085,7 +865,7 @@
               <div class="rw-tile">
                 <div class="rw-label">1. 3-App Ecosystem Lockup</div>
                 <div class="suite-3">
-                  <div class="suite-chip" style="background:#0C5B5A;color:#fff;">
+                  <div class="suite-chip" style="background:#5A1226;color:#fff;">
                     <div class="s-ico"><img src="${logo.img}" alt="" /></div>
                     <span>Boutiquekart</span>
                   </div>
@@ -1118,13 +898,13 @@
               <div class="rw-tile">
                 <div class="rw-label">3. Printed Countertop Swatch Card</div>
                 <div style="background:#fff;border:1.5px solid var(--border-strong);border-radius:11px;padding:10px;display:flex;gap:10px;align-items:center;margin:auto 0;">
-                  <div style="width:42px;height:52px;border-radius:6px;background:#0C5B5A;flex-shrink:0;"></div>
+                  <div style="width:42px;height:52px;border-radius:6px;background:#5A1226;flex-shrink:0;"></div>
                   <div style="min-width:0;">
                     <div style="display:flex;align-items:center;gap:6px;">
                       <img src="${logo.img}" style="width:18px;height:18px;border-radius:4px;" alt="" />
                       <span style="font-size:12.5px;font-weight:800;letter-spacing:-0.02em;">Boutiquekart</span>
                     </div>
-                    <div class="font-mono" style="font-size:10.5px;font-weight:700;color:#0C5B5A;margin-top:3px;">SHADE #047 · Rama Green</div>
+                    <div class="font-mono" style="font-size:10.5px;font-weight:700;color:#5A1226;margin-top:3px;">SHADE #104 · Bridal Maroon</div>
                     <div style="font-size:10px;color:var(--muted);">2×2 Rubia · Exact Fall + Astar</div>
                   </div>
                 </div>
@@ -1139,18 +919,12 @@
       document.getElementById('sectionNote').innerHTML = NOTES[activeFilter];
       const mount = document.getElementById('gridMount');
 
-      if (activeFilter === 'ankit') {
-        mount.innerHTML = renderAnkitPitch();
-        return;
-      }
+      if (activeFilter === 'ankit') { mount.innerHTML = renderAnkitPitch(); return; }
       if (activeFilter === 'realrefs') {
         mount.innerHTML = `<div class="swatch-grid cols-3">${REAL_REFS.map(r => `
           <article class="swatch-card">
             <img src="${r.img}" alt="${r.title}" loading="lazy" />
-            <div class="swatch-info">
-              <h3>${r.title}</h3>
-              <p>${r.desc}</p>
-            </div>
+            <div class="swatch-info"><h3>${r.title}</h3><p>${r.desc}</p></div>
           </article>
         `).join('')}</div>`;
         return;
@@ -1159,28 +933,25 @@
         mount.innerHTML = `<div class="swatch-grid">${SWATCHES.map(s => `
           <article class="swatch-card">
             <img src="${s.img}" alt="${s.title}" loading="lazy" />
-            <div class="swatch-info">
-              <h3>${s.title}</h3>
-              <p>${s.desc}</p>
-            </div>
+            <div class="swatch-info"><h3>${s.title}</h3><p>${s.desc}</p></div>
           </article>
         `).join('')}</div>`;
         return;
       }
       if (activeFilter === 'native') {
-        const rama = LOGOS.filter(l => l.r3Native && l.r3Group === 'rama');
         const maroon = LOGOS.filter(l => l.r3Native && l.r3Group === 'maroon');
+        const rama = LOGOS.filter(l => l.r3Native && l.r3Group === 'rama');
         mount.innerHTML = `
           <div class="group-head">
-            <h2>A. Rama Green System (8 Industry-Native Concepts)</h2>
-            <span>Zero Blinkit yellow · Zero jewellery maroon · Authentic Indian trade shade name</span>
-          </div>
-          <div class="logo-grid">${rama.map(renderCard).join('')}</div>
-          <div class="group-head">
-            <h2>B. Heritage Maroon Comparison (Top 4 Side-by-Side)</h2>
-            <span>Same exact flat geometry tested in BoutiqueKart v6.2 Heritage Maroon #5A1226</span>
+            <h2>A. Heritage Maroon System (All 8 Real Shade-Card Concepts)</h2>
+            <span>#5A1226 Deep Heritage Maroon + Card-Stock White + Near-Black · 100% matched to v6.2 apps</span>
           </div>
           <div class="logo-grid">${maroon.map(renderCard).join('')}</div>
+          <div class="group-head">
+            <h2>B. Rama Green Comparison (Claude's Trade-Shade Alternative)</h2>
+            <span>Same 8 real shade-card shapes tested in #0C5B5A Rama Green for side-by-side comparison</span>
+          </div>
+          <div class="logo-grid">${rama.map(renderCard).join('')}</div>
         `;
         return;
       }
@@ -1229,7 +1000,7 @@
           <div class="big-icon-box"><img src="${l.img}" alt="${l.name}" /></div>
           <div class="mockup-panel">
             <div>
-              <div class="mockup-label">1. Android Phone Home Screen (Zero Blinkit Vibe)</div>
+              <div class="mockup-label">1. Android Phone Home Screen (Side-by-Side vs Blinkit)</div>
               <div class="phone-dock" style="margin-top:7px;">
                 <div class="phone-app"><div class="phone-icon"><img src="${l.img}" alt="" /></div><span>Boutiquekart</span></div>
                 <div class="phone-app"><div class="phone-icon" style="background:#25D366;color:#fff;font-weight:800;font-size:17px;">W</div><span>WhatsApp</span></div>
@@ -1238,9 +1009,9 @@
               </div>
             </div>
             <div>
-              <div class="mockup-label">2. Full 3-App Suite (Claude Lockup System)</div>
+              <div class="mockup-label">2. Full 3-App Suite (Heritage Maroon System)</div>
               <div class="suite-3" style="margin-top:7px;">
-                <div class="suite-chip" style="background:#0C5B5A;color:#fff;">
+                <div class="suite-chip" style="background:#5A1226;color:#fff;">
                   <div class="s-ico"><img src="${l.img}" alt="" /></div><span>Boutiquekart</span>
                 </div>
                 <div class="suite-chip" style="background:#FAF8F3;color:#161615;border:1px solid var(--border-strong);">
@@ -1315,16 +1086,16 @@
 
     function copyAnkitLink() {
       const url = `${window.location.origin}${window.location.pathname}?tab=ankit`;
-      navigator.clipboard?.writeText(url).then(() => showToast('Copied clean Top-3 Pitch link for Ankit!')).catch(() => showToast(url));
+      navigator.clipboard?.writeText(url).then(() => showToast('Copied clean Top-3 Heritage Maroon Pitch link for Ankit!')).catch(() => showToast(url));
     }
 
     function buildVoteMessage() {
-      if (picks.length === 0) return 'Checking Boutiquekart Round 3 Brand Studio: ' + window.location.href;
+      if (picks.length === 0) return 'Checking Boutiquekart Heritage Maroon Brand Studio: ' + window.location.href;
       const lines = picks.map((id, i) => {
         const l = LOGOS.find(x => x.id === id);
         return `${i + 1}. ${l.code} — ${l.name}`;
       });
-      return `*Boutiquekart Official Logo — Round 3 Final Picks*\n\n${lines.join('\n')}\n\nReviewed on: ${window.location.href}`;
+      return `*Boutiquekart Official Logo — Final Picks*\n\n${lines.join('\n')}\n\nReviewed on: ${window.location.href}`;
     }
 
     function shareWhatsApp() {
